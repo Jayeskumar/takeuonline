@@ -10,7 +10,17 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Takeuonline — We take your business online">
   <meta property="og:description" content="Websites, online stores and web apps for businesses across India. Fixed quotes, quick launches, and you own everything.">
+  <!-- Once you have a domain, make og:image an absolute URL (https://yourdomain/assets/og-image.png)
+       and add <link rel="canonical" href="https://yourdomain/">. WhatsApp and Facebook need absolute image URLs. -->
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Takeuonline">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
@@ -28,12 +38,77 @@
     "priceRange": "₹₹"
   }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does \"Takeuonline\" mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's \"Take U Online\": that's the whole job. We take your business from offline to online, with a website, store or app that brings you customers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quickly can my website go live?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Starter or Business website can go live in about 7–10 working days once we have your content (text, logo and photos). Online stores usually take 4–6 weeks, and web apps are planned in phases with dates agreed up front."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use one of your designs and change it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, that's what they're for. Pick any of the 18 designs and we'll change the colours, fonts, photos, sections and content to match your brand. You can also mix ideas from several designs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I don't have photos or written content. Can you help?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We can write the text for your pages in simple language, edit your phone photos, use suitable licensed stock images, and design a logo if you need one."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can the website be in Tamil, Hindi or another language?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We build sites in English and Indian languages, either fully in one language or with an easy language switch, using fonts that read well on phones."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will I be able to edit the website myself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you'd like to. We can set up an easy editor and show you how it works, or you can simply send changes to us on WhatsApp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do payments work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually 50% to start and 50% before launch, with a proper GST invoice. You can pay by UPI or bank transfer."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ============ HEADER ============ -->
   <header class="site-header" id="top">
+    <span class="progress" aria-hidden="true"></span>
     <div class="container nav-wrap">
       <a href="#top" class="brand" aria-label="Takeuonline home">
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
@@ -250,25 +325,32 @@
           </div>
         </div>
 
+        <div class="filters reel-filters reveal" role="group" aria-label="Filter designs">
+          <button class="filter active" type="button" data-kind="all" aria-pressed="true">All 18</button>
+          <button class="filter" type="button" data-kind="Premium 3D" aria-pressed="false">Premium 3D</button>
+          <button class="filter" type="button" data-kind="Cinematic" aria-pressed="false">Cinematic</button>
+          <button class="filter" type="button" data-kind="Classic" aria-pressed="false">Classic</button>
+        </div>
+
         <ul class="reel" id="reel">
-          <li><a class="tpl" href="templates/silk-saree/"><div class="tpl-img"><img src="templates/thumbs/silk-saree.webp" alt="" loading="lazy" decoding="async"><span class="kind p">Premium 3D</span></div><div class="tpl-body"><div><strong>Silk Saree Boutique</strong><small>Textiles &amp; fashion</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/barber/"><div class="tpl-img"><img src="templates/thumbs/barber.webp" alt="" loading="lazy" decoding="async"><span class="kind p">Premium 3D</span></div><div class="tpl-body"><div><strong>Barbershop</strong><small>Grooming &amp; salons</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/villas/"><div class="tpl-img"><img src="templates/thumbs/villas.webp" alt="" loading="lazy" decoding="async"><span class="kind p">Premium 3D</span></div><div class="tpl-body"><div><strong>Luxury Villas</strong><small>Premium real estate</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/solar/"><div class="tpl-img"><img src="templates/thumbs/solar.webp" alt="" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>Rooftop Solar</strong><small>Energy &amp; installers</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/tech/"><div class="tpl-img"><img src="templates/thumbs/tech.webp" alt="" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>IT &amp; Software</strong><small>Tech companies</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/travel/"><div class="tpl-img"><img src="templates/thumbs/travel.webp" alt="" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>Travel &amp; Tours</strong><small>Tour operators</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/jewellery/"><div class="tpl-img"><img src="templates/thumbs/jewellery.webp" alt="" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>Jewellery Showroom</strong><small>Gold &amp; diamonds</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/coffee/"><div class="tpl-img"><img src="templates/thumbs/coffee.webp" alt="" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>Coffee House</strong><small>Cafés &amp; roasters</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/wedding/"><div class="tpl-img"><img src="templates/thumbs/wedding.webp" alt="" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>Wedding Studio</strong><small>Photo &amp; films</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/hospital/"><div class="tpl-img"><img src="templates/thumbs/hospital.webp" alt="" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Hospital &amp; Clinic</strong><small>Healthcare</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/labs-scans/"><div class="tpl-img"><img src="templates/thumbs/labs-scans.webp" alt="" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Labs &amp; Scans</strong><small>Diagnostics</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/pharmacy/"><div class="tpl-img"><img src="templates/thumbs/pharmacy.webp" alt="" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Pharmacy</strong><small>Medical shops</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/restaurant/"><div class="tpl-img"><img src="templates/thumbs/restaurant.webp" alt="" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Restaurant</strong><small>Dining &amp; cafés</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/bakery/"><div class="tpl-img"><img src="templates/thumbs/bakery.webp" alt="" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Bakery</strong><small>Cakes &amp; sweets</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/salon/"><div class="tpl-img"><img src="templates/thumbs/salon.webp" alt="" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Salon &amp; Spa</strong><small>Beauty &amp; bridal</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/school/"><div class="tpl-img"><img src="templates/thumbs/school.webp" alt="" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>School</strong><small>Education</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/gym/"><div class="tpl-img"><img src="templates/thumbs/gym.webp" alt="" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Gym &amp; Fitness</strong><small>Studios &amp; coaches</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
-          <li><a class="tpl" href="templates/real-estate/"><div class="tpl-img"><img src="templates/thumbs/real-estate.webp" alt="" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Real Estate</strong><small>Builders &amp; agents</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Premium 3D"><a class="tpl" href="templates/silk-saree/"><div class="tpl-img"><img src="templates/thumbs/silk-saree.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind p">Premium 3D</span></div><div class="tpl-body"><div><strong>Silk Saree Boutique</strong><small>Textiles &amp; fashion</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Premium 3D"><a class="tpl" href="templates/barber/"><div class="tpl-img"><img src="templates/thumbs/barber.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind p">Premium 3D</span></div><div class="tpl-body"><div><strong>Barbershop</strong><small>Grooming &amp; salons</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Premium 3D"><a class="tpl" href="templates/villas/"><div class="tpl-img"><img src="templates/thumbs/villas.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind p">Premium 3D</span></div><div class="tpl-body"><div><strong>Luxury Villas</strong><small>Premium real estate</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Cinematic"><a class="tpl" href="templates/solar/"><div class="tpl-img"><img src="templates/thumbs/solar.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>Rooftop Solar</strong><small>Energy &amp; installers</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Cinematic"><a class="tpl" href="templates/tech/"><div class="tpl-img"><img src="templates/thumbs/tech.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>IT &amp; Software</strong><small>Tech companies</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Cinematic"><a class="tpl" href="templates/travel/"><div class="tpl-img"><img src="templates/thumbs/travel.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>Travel &amp; Tours</strong><small>Tour operators</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Cinematic"><a class="tpl" href="templates/jewellery/"><div class="tpl-img"><img src="templates/thumbs/jewellery.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>Jewellery Showroom</strong><small>Gold &amp; diamonds</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Cinematic"><a class="tpl" href="templates/coffee/"><div class="tpl-img"><img src="templates/thumbs/coffee.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>Coffee House</strong><small>Cafés &amp; roasters</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Cinematic"><a class="tpl" href="templates/wedding/"><div class="tpl-img"><img src="templates/thumbs/wedding.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind p">Cinematic</span></div><div class="tpl-body"><div><strong>Wedding Studio</strong><small>Photo &amp; films</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Classic"><a class="tpl" href="templates/hospital/"><div class="tpl-img"><img src="templates/thumbs/hospital.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Hospital &amp; Clinic</strong><small>Healthcare</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Classic"><a class="tpl" href="templates/labs-scans/"><div class="tpl-img"><img src="templates/thumbs/labs-scans.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Labs &amp; Scans</strong><small>Diagnostics</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Classic"><a class="tpl" href="templates/pharmacy/"><div class="tpl-img"><img src="templates/thumbs/pharmacy.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Pharmacy</strong><small>Medical shops</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Classic"><a class="tpl" href="templates/restaurant/"><div class="tpl-img"><img src="templates/thumbs/restaurant.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Restaurant</strong><small>Dining &amp; cafés</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Classic"><a class="tpl" href="templates/bakery/"><div class="tpl-img"><img src="templates/thumbs/bakery.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Bakery</strong><small>Cakes &amp; sweets</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Classic"><a class="tpl" href="templates/salon/"><div class="tpl-img"><img src="templates/thumbs/salon.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Salon &amp; Spa</strong><small>Beauty &amp; bridal</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Classic"><a class="tpl" href="templates/school/"><div class="tpl-img"><img src="templates/thumbs/school.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>School</strong><small>Education</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Classic"><a class="tpl" href="templates/gym/"><div class="tpl-img"><img src="templates/thumbs/gym.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Gym &amp; Fitness</strong><small>Studios &amp; coaches</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
+          <li data-kind="Classic"><a class="tpl" href="templates/real-estate/"><div class="tpl-img"><img src="templates/thumbs/real-estate.webp" alt="" width="720" height="450" loading="lazy" decoding="async"><span class="kind">Classic</span></div><div class="tpl-body"><div><strong>Real Estate</strong><small>Builders &amp; agents</small></div><span class="go" aria-hidden="true">↗</span></div></a></li>
         </ul>
 
         <div class="reel-foot reveal">
@@ -308,6 +390,19 @@
             </ul>
           </div>
         </div>
+
+        <form class="check reveal" id="check-form" novalidate>
+          <div class="check-copy">
+            <h3>Already have a website? Get a free check.</h3>
+            <p>Send us your link and we'll review it for mobile, speed, Google and enquiries, then reply on WhatsApp with what to fix. Free, no obligation.</p>
+          </div>
+          <div class="check-field">
+            <label class="sr-only" for="check-url">Your website address</label>
+            <input id="check-url" name="url" type="text" inputmode="url" placeholder="yourbusiness.in" autocomplete="url">
+            <button type="submit" class="btn btn-primary">Check my site <span class="arrow">→</span></button>
+          </div>
+          <p class="check-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
 
@@ -377,6 +472,13 @@
                 </label>
               </div>
             </fieldset>
+
+            <div class="included">
+              <h4>Included in every package</h4>
+              <ul>
+                <li>Mobile-first design</li><li>Free SSL padlock</li><li>1 year hosting</li><li>WhatsApp &amp; call buttons</li><li>Google Maps</li><li>Basic SEO</li><li>Speed optimised</li><li>You own the domain</li>
+              </ul>
+            </div>
 
             <fieldset class="q-step">
               <legend class="sr-only">Add extras</legend>
@@ -475,7 +577,7 @@
             <p>Tell us a little about your business. We'll reply within one working day with ideas, a suggested design and a free quote.</p>
             <ul class="contact-list">
               <li><a href="tel:+910000000000" data-config="phone"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><small>Call us</small><span class="cv">+91 00000 00000</span></span></a></li>
-              <li><a href="https://wa.me/910000000000" data-config="whatsapp" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.4z"/></svg></span><span><small>WhatsApp</small>Chat with us now</span></a></li>
+              <li><a href="https://wa.me/910000000000" data-config="whatsapp" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg></span><span><small>WhatsApp</small>Chat with us now</span></a></li>
               <li><a href="mailto:hello@takeuonline.example" data-config="email"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><span class="cv">hello@takeuonline.example</span></span></a></li>
               <li><span><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><small>Where we work</small><span data-config="address">India · working with clients everywhere</span></span></span></li>
             </ul>
@@ -547,6 +649,12 @@
       </div>
     </div>
   </footer>
+
+  <nav class="m-bar" aria-label="Quick contact">
+    <a href="tel:+910000000000" data-config="phone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Call</span></a>
+    <a href="https://wa.me/910000000000" data-config="whatsapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg><span>WhatsApp</span></a>
+    <a href="#quote" class="m-bar-cta"><span>Get a quote</span><span aria-hidden="true">→</span></a>
+  </nav>
 
   <a class="wa-float" href="https://wa.me/910000000000" data-config="whatsapp" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
     <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5l-.1-.1z"/></svg>

@@ -64,7 +64,11 @@ if (monthEl) monthEl.textContent = now.toLocaleString("en-IN", { month: "long", 
 const header = $(".site-header");
 const toggle = $(".nav-toggle");
 const nav = $("#site-nav");
-const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
+const onScroll = () => {
+  header.classList.toggle("scrolled", window.scrollY > 8);
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  header.style.setProperty("--p", max > 0 ? (window.scrollY / max).toFixed(4) : 0);
+};
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
@@ -178,6 +182,14 @@ $$("[data-reel]").forEach((btn) => btn.addEventListener("click", () => {
   reel.scrollBy({ left: amount * +btn.dataset.reel * 2, behavior: reduceMotion ? "auto" : "smooth" });
 }));
 
+/* ---------- Designs reel filters ---------- */
+const kindBtns = $$(".reel-filters .filter");
+kindBtns.forEach((btn) => btn.addEventListener("click", () => {
+  kindBtns.forEach((b) => { const on = b === btn; b.classList.toggle("active", on); b.setAttribute("aria-pressed", String(on)); });
+  $$("li", reel).forEach((li) => { li.hidden = !(btn.dataset.kind === "all" || li.dataset.kind === btn.dataset.kind); });
+  reel.scrollTo({ left: 0, behavior: reduceMotion ? "auto" : "smooth" });
+}));
+
 /* ---------- Quote builder ---------- */
 const quoteForm = $("#quote-form");
 const addonsEl = $("#addons");
@@ -224,6 +236,36 @@ $$("[data-pick-plan]").forEach((btn) => btn.addEventListener("click", () => {
   }
   renderQuote();
 }));
+
+/* ---------- Free website check ---------- */
+const checkForm = $("#check-form");
+if (checkForm) {
+  const field = $(".check-field", checkForm);
+  const status = $(".check-status", checkForm);
+  checkForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const url = checkForm.elements.url.value.trim();
+    const valid = /^(https?:\/\/)?[\w-]+(\.[\w-]+)+(\/\S*)?$/i.test(url);
+    field.classList.toggle("invalid", !valid);
+    status.classList.toggle("err", !valid);
+    if (!valid) {
+      status.textContent = "Please enter your website address, like yourbusiness.in";
+      checkForm.elements.url.focus();
+      return;
+    }
+    const text = `Hello Takeuonline! Please do a free check of my website: ${url}`;
+    window.open(`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+    status.textContent = "Opening WhatsApp… We'll send your free check within one working day.";
+  });
+}
+
+/* ---------- Mobile action bar: step aside when the contact form is on screen ---------- */
+const mBar = $(".m-bar");
+const contactSection = $("#contact");
+if (mBar && contactSection && "IntersectionObserver" in window) {
+  new IntersectionObserver(([entry]) => mBar.classList.toggle("away", entry.isIntersecting), { threshold: 0.15 })
+    .observe(contactSection);
+}
 
 /* ---------- Contact form ---------- */
 const form = $("#contact-form");
