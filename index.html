@@ -30,9 +30,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
   <script>try{var t=localStorage.getItem("sq-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
-  <link rel="stylesheet" href="css/style.css?v=20261206b">
-  <link rel="stylesheet" href="css/motion.css?v=20261206b">
-  <link rel="stylesheet" href="css/home.css?v=20261206b">
+  <link rel="stylesheet" href="css/style.css?v=20261206c">
+  <link rel="stylesheet" href="css/motion.css?v=20261206c">
+  <link rel="stylesheet" href="css/home.css?v=20261206c">
   <!-- "loading" shows the short intro loader on desktop only, once per browser session. Phones and tablets
        (what Google measures for rankings) and repeat views open instantly, which keeps page speed / LCP fast.
        The timer is a failsafe so the page can never stay covered. -->
@@ -254,6 +254,60 @@
           }
         ]
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jayeskumar.github.io/takeuonline/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does it take to build a website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Starter website is usually ready in about 7–10 working days once we have your content. Business sites take 2–4 weeks, and e-commerce stores 4–6 weeks depending on the number of products and integrations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my website be in Tamil, Hindi or another Indian language?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We build sites in English, Tamil, Hindi and other Indian languages — fully in one language, or multilingual with a simple language switch — with proper fonts that read well on phones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide domain, hosting and email?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can register your .in or .com domain in your name, host the website with SSL, and set up professional business email like you@yourbusiness.in."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will I be able to update the website myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you'd like to, we build on an easy editor and train you. Or simply send us changes on WhatsApp and we'll handle them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I'm not in Tamil Nadu. Can we still work together?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. We work with businesses in every part of India — and abroad — entirely online over phone, video calls and WhatsApp. Our process, invoices (with GST) and support work the same wherever you are."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the payment terms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typically 50% to start and 50% before launch, with a proper GST invoice. Payment by UPI, bank transfer or cheque."
+          }
+        }
+      ]
     }
   ]
 }
@@ -310,7 +364,7 @@
   <!-- ============ HEADER ============ -->
   <header class="site-header" id="top">
     <div class="container nav-wrap">
-      <a href="#top" class="brand" aria-label="SaasMinds Solutions home">
+      <a href="#top" class="brand">
         <svg class="brand-mark sq-mark" viewBox="0 2 100 100" width="40" height="40" aria-hidden="true" focusable="false"><g class="sq-spin" stroke-width="8" stroke-linejoin="round"><polygon class="sq-p sq-tl" points="31.5 14.5 43.6 37 43.6 66 31.5 43.5" fill="url(#sqg-tl)" stroke="url(#sqg-tl)"/><polygon class="sq-p sq-tr" points="68.5 14.5 56.4 37 56.4 66 68.5 43.5" fill="url(#sqg-tr)" stroke="url(#sqg-tr)"/><polygon class="sq-p sq-l" points="8.4 20.5 22 12.3 22 91.7 8.4 91.7" fill="url(#sqg-l)" stroke="url(#sqg-l)"/><polygon class="sq-p sq-r" points="78 12.3 91.6 20.5 91.6 91.7 78 91.7" fill="url(#sqg-r)" stroke="url(#sqg-r)"/></g></svg>
         <span class="brand-text">Saas<strong>Minds</strong><small>Think · Build · Grow</small></span>
       </a>
@@ -517,120 +571,120 @@
           <a href="templates/restaurant/index.html">Restaurant</a><a href="templates/cafe/index.html">Café</a><a href="templates/bakery/index.html">Bakery</a><a href="templates/hospital/index.html">Hospital &amp; clinic</a><a href="templates/labs-scans/index.html">Labs &amp; scans</a><a href="templates/pharmacy/index.html">Pharmacy</a><a href="templates/salon/index.html">Salon &amp; spa</a><a href="templates/school/index.html">School</a><a href="templates/gym/index.html">Gym</a><a href="templates/real-estate/index.html">Real estate</a><a href="templates/mobile-shop/index.html">Mobile shop</a><a href="templates/fashion/index.html">Fashion</a><a href="templates/jewellery/index.html">Jewellery</a><a href="templates/photography/index.html">Photography</a>
         </div>
         <div class="tslider" role="region" aria-roledescription="carousel" aria-label="Example website templates">
-          <ul class="ts-track" tabindex="0" aria-live="off">
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="1 of 14: Pharmacy" style="--tc:#0f9d76">
+          <div class="ts-track" tabindex="0" aria-live="off">
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="1 of 14: Pharmacy" style="--tc:#0f9d76">
               <a class="ts-thumb" href="templates/pharmacy/index.html" aria-label="Open the Pharmacy demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/pharmacy/index.html" title="Pharmacy template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Pharmacy</h3>
                 <p>Prescription upload, categories, offers and store locator.</p>
                 <div class="ts-actions"><a href="templates/pharmacy/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Pharmacy#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="2 of 14: Restaurant" style="--tc:#d4a24c">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="2 of 14: Restaurant" style="--tc:#d4a24c">
               <a class="ts-thumb" href="templates/restaurant/index.html" aria-label="Open the Restaurant demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/restaurant/index.html" title="Restaurant template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Restaurant</h3>
                 <p>Tabbed menu with ₹ prices, veg / non-veg marks and reservations.</p>
                 <div class="ts-actions"><a href="templates/restaurant/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Restaurant#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="3 of 14: Hospital &amp; Clinic" style="--tc:#0b63ce">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="3 of 14: Hospital &amp; Clinic" style="--tc:#0b63ce">
               <a class="ts-thumb" href="templates/hospital/index.html" aria-label="Open the Hospital &amp; Clinic demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/hospital/index.html" title="Hospital &amp; Clinic template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Hospital &amp; Clinic</h3>
                 <p>Appointment booking, departments, doctors and health packages.</p>
                 <div class="ts-actions"><a href="templates/hospital/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Hospital#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="4 of 14: Diagnostic Labs &amp; Scans" style="--tc:#22d3ee">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="4 of 14: Diagnostic Labs &amp; Scans" style="--tc:#22d3ee">
               <a class="ts-thumb" href="templates/labs-scans/index.html" aria-label="Open the Diagnostic Labs &amp; Scans demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/labs-scans/index.html" title="Diagnostic Labs &amp; Scans template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Diagnostic Labs &amp; Scans</h3>
                 <p>Test search, home sample collection, scan prices and reports.</p>
                 <div class="ts-actions"><a href="templates/labs-scans/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Labs%20%26%20Scans#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="5 of 14: Bakery &amp; Cake Shop" style="--tc:#b5651d">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="5 of 14: Bakery &amp; Cake Shop" style="--tc:#b5651d">
               <a class="ts-thumb" href="templates/bakery/index.html" aria-label="Open the Bakery &amp; Cake Shop demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/bakery/index.html" title="Bakery &amp; Cake Shop template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Bakery &amp; Cake Shop</h3>
                 <p>Bestsellers, custom cake orders and eggless tags.</p>
                 <div class="ts-actions"><a href="templates/bakery/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Bakery#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="6 of 14: Salon &amp; Spa" style="--tc:#e88d9b">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="6 of 14: Salon &amp; Spa" style="--tc:#e88d9b">
               <a class="ts-thumb" href="templates/salon/index.html" aria-label="Open the Salon &amp; Spa demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/salon/index.html" title="Salon &amp; Spa template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Salon &amp; Spa</h3>
                 <p>Service price list, bridal packages, team and booking.</p>
                 <div class="ts-actions"><a href="templates/salon/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Salon%20%26%20Spa#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="7 of 14: School" style="--tc:#1d4ed8">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="7 of 14: School" style="--tc:#1d4ed8">
               <a class="ts-thumb" href="templates/school/index.html" aria-label="Open the School demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/school/index.html" title="School template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>School</h3>
                 <p>Admissions, academics, facilities and a notice board.</p>
                 <div class="ts-actions"><a href="templates/school/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=School#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="8 of 14: Gym &amp; Fitness" style="--tc:#f97316">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="8 of 14: Gym &amp; Fitness" style="--tc:#f97316">
               <a class="ts-thumb" href="templates/gym/index.html" aria-label="Open the Gym &amp; Fitness demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/gym/index.html" title="Gym &amp; Fitness template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Gym &amp; Fitness</h3>
                 <p>Plans, class schedule, BMI calculator and free trials.</p>
                 <div class="ts-actions"><a href="templates/gym/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Gym%20%26%20Fitness#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="9 of 14: Real Estate &amp; Builders" style="--tc:#0f766e">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="9 of 14: Real Estate &amp; Builders" style="--tc:#0f766e">
               <a class="ts-thumb" href="templates/real-estate/index.html" aria-label="Open the Real Estate &amp; Builders demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/real-estate/index.html" title="Real Estate &amp; Builders template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Real Estate &amp; Builders</h3>
                 <p>Property filters, amenities, EMI calculator and site visits.</p>
                 <div class="ts-actions"><a href="templates/real-estate/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Real%20Estate#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="10 of 14: Mobile Shop" style="--tc:#2b59ff">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="10 of 14: Mobile Shop" style="--tc:#2b59ff">
               <a class="ts-thumb" href="templates/mobile-shop/index.html" aria-label="Open the Mobile Shop demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/mobile-shop/index.html" title="Mobile Shop template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Mobile Shop</h3>
                 <p>Phones with EMI, accessories, repairs and an exchange estimator.</p>
                 <div class="ts-actions"><a href="templates/mobile-shop/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Mobile%20Shop#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="11 of 14: Photography &amp; Films" style="--tc:#c9a46a">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="11 of 14: Photography &amp; Films" style="--tc:#c9a46a">
               <a class="ts-thumb" href="templates/photography/index.html" aria-label="Open the Photography &amp; Films demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/photography/index.html" title="Photography &amp; Films template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Photography &amp; Films</h3>
                 <p>Portfolio gallery, wedding packages and date booking.</p>
                 <div class="ts-actions"><a href="templates/photography/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Photography#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="12 of 14: Fashion &amp; Clothing" style="--tc:#c2571a">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="12 of 14: Fashion &amp; Clothing" style="--tc:#c2571a">
               <a class="ts-thumb" href="templates/fashion/index.html" aria-label="Open the Fashion &amp; Clothing demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/fashion/index.html" title="Fashion &amp; Clothing template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Fashion &amp; Clothing</h3>
                 <p>Shop by category, new arrivals, offers and tailoring bookings.</p>
                 <div class="ts-actions"><a href="templates/fashion/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Fashion%20%26%20Clothing#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="13 of 14: Café &amp; Coffee Shop" style="--tc:#3b2a20">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="13 of 14: Café &amp; Coffee Shop" style="--tc:#3b2a20">
               <a class="ts-thumb" href="templates/cafe/index.html" aria-label="Open the Café &amp; Coffee Shop demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/cafe/index.html" title="Café &amp; Coffee Shop template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Café &amp; Coffee Shop</h3>
                 <p>Coffee and food menu, events and table reservations.</p>
                 <div class="ts-actions"><a href="templates/cafe/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Cafe#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="14 of 14: Jewellery Store" style="--tc:#6b1426">
+            </div>
+            <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="14 of 14: Jewellery Store" style="--tc:#6b1426">
               <a class="ts-thumb" href="templates/jewellery/index.html" aria-label="Open the Jewellery Store demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/jewellery/index.html" title="Jewellery Store template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
               <div class="ts-body">
                 <h3>Jewellery Store</h3>
                 <p>Today's gold rate, collections and a savings scheme calculator.</p>
                 <div class="ts-actions"><a href="templates/jewellery/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Jewellery#contact" class="btn btn-primary btn-sm">Use this design</a></div>
               </div>
-            </li>
-          </ul>
+            </div>
+          </div>
           <button class="ts-nav ts-prev" type="button" aria-label="Previous templates">‹</button>
           <button class="ts-nav ts-next" type="button" aria-label="Next templates">›</button>
           <div class="ts-dots" role="group" aria-label="Choose slide"></div>
@@ -772,7 +826,7 @@
   <footer class="site-footer fx">
     <div class="container fx-grid">
       <div class="fx-brand">
-        <a href="#top" class="brand" aria-label="SaasMinds Solutions home">
+        <a href="#top" class="brand">
           <svg class="brand-mark sq-mark" viewBox="0 2 100 100" width="40" height="40" aria-hidden="true" focusable="false"><g class="sq-spin" stroke-width="8" stroke-linejoin="round"><polygon class="sq-p sq-tl" points="31.5 14.5 43.6 37 43.6 66 31.5 43.5" fill="url(#sqg-tl)" stroke="url(#sqg-tl)"/><polygon class="sq-p sq-tr" points="68.5 14.5 56.4 37 56.4 66 68.5 43.5" fill="url(#sqg-tr)" stroke="url(#sqg-tr)"/><polygon class="sq-p sq-l" points="8.4 20.5 22 12.3 22 91.7 8.4 91.7" fill="url(#sqg-l)" stroke="url(#sqg-l)"/><polygon class="sq-p sq-r" points="78 12.3 91.6 20.5 91.6 91.7 78 91.7" fill="url(#sqg-r)" stroke="url(#sqg-r)"/></g></svg>
           <span class="brand-text">Saas<strong>Minds</strong><small>Think · Build · Grow</small></span>
         </a>
@@ -784,15 +838,15 @@
         </ul>
       </div>
       <div>
-        <h4>What we do</h4>
+        <h3 class="fx-h">What we do</h3>
         <ul><li><a href="#services">Business websites</a></li><li><a href="#services">E-commerce stores</a></li><li><a href="#services">Web apps &amp; SaaS</a></li><li><a href="#services">Mobile apps</a></li><li><a href="#services">SEO &amp; Google</a></li><li><a href="#services">Indian language sites</a></li><li><a href="#services">Hosting &amp; care</a></li></ul>
       </div>
       <div>
-        <h4>Templates</h4>
+        <h3 class="fx-h">Templates</h3>
         <ul><li><a href="templates/restaurant/index.html">Restaurant</a></li><li><a href="templates/cafe/index.html">Café</a></li><li><a href="templates/bakery/index.html">Bakery</a></li><li><a href="templates/hospital/index.html">Hospital</a></li><li><a href="templates/jewellery/index.html">Jewellery</a></li><li><a href="templates/real-estate/index.html">Real estate</a></li><li><a href="templates/index.html">All templates</a></li></ul>
       </div>
       <div>
-        <h4>Company</h4>
+        <h3 class="fx-h">Company</h3>
         <ul><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul>
       </div>
     </div>
@@ -802,18 +856,18 @@
     </div>
   </footer>
 
-  <a class="wa-float" href="https://wa.me/910000000000" data-config="whatsapp" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <aside aria-label="Chat on WhatsApp"><a class="wa-float" href="https://wa.me/910000000000" data-config="whatsapp" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
     <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5l-.1-.1z"/></svg>
-  </a>
+  </a></aside>
 
   <button class="to-top" type="button" aria-label="Back to top">
     <svg viewBox="0 0 48 48" aria-hidden="true"><circle class="tt-track" cx="24" cy="24" r="21"/><circle class="tt-ring" cx="24" cy="24" r="21" pathLength="100"/><path class="tt-arrow" d="M24 31V17M18 22.5l6-6 6 6"/></svg>
   </button>
 
-  <script src="js/theme.js?v=20261206b"></script>
-  <script src="js/loader.js?v=20261206b" defer></script>
-  <script src="js/main.js?v=20261206b" defer></script>
-  <script src="js/motion.js?v=20261206b" defer></script>
-  <script src="js/home.js?v=20261206b" defer></script>
+  <script src="js/theme.js?v=20261206c"></script>
+  <script src="js/loader.js?v=20261206c" defer></script>
+  <script src="js/main.js?v=20261206c" defer></script>
+  <script src="js/motion.js?v=20261206c" defer></script>
+  <script src="js/home.js?v=20261206c" defer></script>
 </body>
 </html>

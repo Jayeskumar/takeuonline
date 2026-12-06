@@ -12,7 +12,7 @@
 
 - [Services overview](https://jayeskumar.github.io/takeuonline/#services): business websites, e-commerce stores (UPI, cards, COD via Razorpay or PhonePe), web apps and SaaS, mobile apps, SEO and Google Business Profile, Indian language sites, hosting, domain and website care.
 - [Pricing](https://jayeskumar.github.io/takeuonline/#pricing): Starter website from ₹9,999; Business website from ₹24,999; E-commerce store from ₹44,999. Payment is usually 50% to start and 50% before launch, with a GST invoice.
-- [How we work](https://jayeskumar.github.io/takeuonline/#process): a free discovery call, a clickable design to review, build and testing on real phones, then launch and ongoing support.
+- [How we work](https://jayeskumar.github.io/takeuonline/#contact): a free discovery call, a clickable design to review, build and testing on real phones, then launch and ongoing support.
 
 ## Website templates
 
