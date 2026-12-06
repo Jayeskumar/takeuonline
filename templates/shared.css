@@ -1,5 +1,5 @@
 /* =========================================================
-   Shared base for Takeuonline demo templates.
+   Shared base for SaasMinds demo templates.
    Each template sets its own palette and fonts via CSS
    variables in its <style> block, and adds its own sections.
    ========================================================= */
@@ -77,7 +77,7 @@ p { margin: 0 0 1em; }
   .search .btn { padding-inline: 16px; }
 }
 
-/* ---------- Demo bar (links back to Takeuonline) ---------- */
+/* ---------- Demo bar (links back to SaasMinds) ---------- */
 .demo-bar { background: #071f23; color: #b9d3cf; font: 500 .82rem/1.3 "DM Sans", system-ui, sans-serif; position: relative; z-index: 60; }
 .demo-bar .container { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 0; }
 .demo-bar a { color: #fff; text-decoration: none; font-weight: 600; }

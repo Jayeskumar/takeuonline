@@ -1,5 +1,5 @@
 /* =========================================================
-   Takeuonline — main stylesheet (teal + orange theme)
+   SaasMinds — main stylesheet (teal + orange theme)
    ========================================================= */
 
 :root {
@@ -519,18 +519,16 @@ p { margin: 0 0 1em; }
 
 
 /* =========================================================
-   Takeuonline additions
+   SaasMinds additions
    ========================================================= */
 h1, h2, h3, h4, .brand-text, .price, .why-num, .step-n, .work-thumb { font-family: var(--font-head); }
 h1 { letter-spacing: -.035em; }
 .btn-accent { background: var(--accent); color: #1c1308; box-shadow: 0 10px 24px -10px var(--accent); }
 .btn-accent:hover { background: #fb8a3c; transform: translateY(-2px); }
 
-/* Brand mark: arrow pointing up and out, with a green "online" dot */
+/* Brand mark: an "M" drawn as a network of connected points */
 .brand-mark rect { fill: var(--night); }
-.brand-mark circle { stroke: var(--night); }
 .brand.light .brand-mark rect { fill: #fff; }
-.brand.light .brand-mark circle { stroke: #fff; }
 
 /* Designs grid uses real template screenshots */
 .work-thumb.shot { display: block; background: var(--bg-alt); }
@@ -544,8 +542,8 @@ h1 { letter-spacing: -.035em; }
 
 /* About visual: big brand mark */
 .launch { width: 58%; filter: drop-shadow(0 30px 40px rgba(7, 31, 35, .35)); animation: spinY 9s ease-in-out infinite; }
-.launch .arrow-path { stroke-dasharray: 60; animation: draw 3.6s ease-in-out infinite; }
-@keyframes draw { 0% { stroke-dashoffset: 60; } 40%, 100% { stroke-dashoffset: 0; } }
+.launch .arrow-path { stroke-dasharray: 72; animation: draw 3.6s ease-in-out infinite; }
+@keyframes draw { 0% { stroke-dashoffset: 72; } 40%, 100% { stroke-dashoffset: 0; } }
 
 /* Free website check */
 .check { margin-top: 48px; display: grid; grid-template-columns: 1fr 1.05fr; gap: 18px 36px; align-items: center; padding: clamp(24px, 3.4vw, 36px); border-radius: var(--radius); background: color-mix(in srgb, var(--accent) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); }

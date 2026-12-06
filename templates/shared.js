@@ -1,4 +1,4 @@
-/* Shared behaviour for Takeuonline demo templates. */
+/* Shared behaviour for SaasMinds demo templates. */
 
 // Hide the demo bar and floating buttons when shown as a preview inside the gallery.
 if (window.self !== window.top) document.documentElement.classList.add("in-frame");

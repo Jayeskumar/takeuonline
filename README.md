@@ -1,6 +1,6 @@
-# Takeuonline — Website
+# SaasMinds — Website
 
-Marketing website for **Takeuonline** ("Take U Online"), a website design & development company serving businesses across India.
+Marketing website for **SaasMinds Solutions**, a website design & development company serving businesses across India.
 
 A static site: plain HTML, CSS and JavaScript. No build step and no dependencies apart from Google Fonts (Bricolage Grotesque + DM Sans). Live at https://jayeskumar.github.io/takeuonline/ once GitHub Pages is switched on.
 
@@ -21,7 +21,7 @@ Extras: a free website check (sends the visitor's link to you on WhatsApp), "Use
 
 ## Before going live: things to update
 
-1. **Contact details.** Edit the `CONTACT` object at the top of `js/main.js` (phone, WhatsApp number, email, address). Every phone, email and WhatsApp link is filled from there. Also replace the placeholders in `index.html` (search for `0000000000` and `takeuonline.example`) so links work even with JavaScript off.
+1. **Contact details.** Edit the `CONTACT` object at the top of `js/main.js` (phone, WhatsApp number, email, address). Every phone, email and WhatsApp link is filled from there. Also replace the placeholders in `index.html` (search for `0000000000` and `saasminds.example`) so links work even with JavaScript off.
 2. **Pricing.** The three packages in the `#pricing` section are starting points; adjust them to your real rates.
 3. **SEO.** Update the `<title>`, `<meta name="description">` and the JSON-LD block in `index.html` with your city/address. When you move to your own domain, change the three GitHub Pages URLs in the `<head>` (canonical, og:url, og:image). The FAQ structured data in the `<head>` mirrors the FAQ section; update both together.
 

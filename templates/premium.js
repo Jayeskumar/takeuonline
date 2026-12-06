@@ -1,5 +1,5 @@
 /* =========================================================
-   Shared motion helpers for Takeuonline premium 3D templates.
+   Shared motion helpers for SaasMinds premium 3D templates.
    Needs GSAP + ScrollTrigger (and optionally Lenis) loaded first.
    Everything degrades gracefully: if a library fails to load or the
    visitor prefers reduced motion, content simply shows without motion.

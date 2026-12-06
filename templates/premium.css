@@ -1,4 +1,4 @@
-/* Shared bits for Takeuonline premium 3D templates (used with shared.css). */
+/* Shared bits for SaasMinds premium 3D templates (used with shared.css). */
 .sw { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
 .sc { display: inline-block; }
 [data-split] em .sw, [data-split] em .sc { font-style: inherit; }

@@ -1,5 +1,5 @@
 /* =========================================================
-   Takeuonline — site scripts
+   SaasMinds — site scripts
    ---------------------------------------------------------
    Put your real details in CONTACT below. Every phone,
    email and WhatsApp link on the page is filled from here.
@@ -7,7 +7,7 @@
 const CONTACT = {
   phone: "+91 00000 00000",          // shown on the page and used for tel: links
   whatsapp: "910000000000",          // country code + number, digits only
-  email: "hello@takeuonline.example",
+  email: "hello@saasminds.example",
   address: "India · working with clients everywhere",
 };
 
@@ -151,7 +151,7 @@ form.addEventListener("submit", (e) => {
   }
 
   const text = [
-    "Hello Takeuonline!",
+    "Hello SaasMinds!",
     `Name: ${f.name.value.trim()}`,
     `Phone: ${f.phone.value.trim()}`,
     f.business.value.trim() && `Business: ${f.business.value.trim()}`,
@@ -186,7 +186,7 @@ if (checkForm) {
       checkForm.elements.url.focus();
       return;
     }
-    const text = `Hello Takeuonline! Please do a free check of my website: ${url}`;
+    const text = `Hello SaasMinds! Please do a free check of my website: ${url}`;
     window.open(`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
     status.textContent = "Opening WhatsApp… We'll send your free check within one working day.";
   });
