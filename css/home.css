@@ -395,8 +395,12 @@ body.v2 {
   .v2 .svc-chips i { font-size: .74rem; padding: 5px 10px; }
 }
 
-/* Phones: a plain list of service cards. Sticky stacking hid most of each card on small screens. */
+/* Phones: keep the stacking cards, with every card fitting the screen while it is stacked. */
 @media (max-width: 720px) {
-  .v2 .svc-stack { gap: 16px; }
-  .v2 .svc { position: relative; top: auto; box-shadow: none; }
+  .v2 .svc { top: calc(80px + var(--i) * 6px); }
+}
+@media (max-width: 720px) and (max-height: 640px) {
+  .v2 .svc-chips { display: none; }
+  .v2 .svc-big { margin: 0; }
+  .v2 .svc-main > p { display: none; }
 }
