@@ -1,6 +1,6 @@
 # SaasMinds Solutions
 
-> SaasMinds Solutions is a website design and development company based in Tamil Nadu, India, serving businesses across India. We build mobile-first business websites, e-commerce stores, web apps and SaaS products, mobile apps (Android and iPhone), SEO and Google Business Profile setup, and websites in Tamil, Hindi and other Indian languages.
+> SaasMinds Solutions is a website design and development company based in Tamil Nadu, India, serving businesses across India. We build mobile-first business websites, e-commerce stores, web apps and SaaS products, mobile apps (Android and iPhone), SEO and Google Business Profile setup, and websites in Tamil, Hindi and other Indian languages. We also make Kadai, our own retail billing, stock and GST software for shops.
 
 - Website: https://jayeskumar.github.io/takeuonline/
 - Phone and WhatsApp: +91 00000 00000
@@ -13,6 +13,10 @@
 - [Services overview](https://jayeskumar.github.io/takeuonline/#services): business websites, e-commerce stores (UPI, cards, COD via Razorpay or PhonePe), web apps and SaaS, mobile apps, SEO and Google Business Profile, Indian language sites, hosting, domain and website care.
 - [Pricing](https://jayeskumar.github.io/takeuonline/#pricing): Starter website from ₹9,999; Business website from ₹24,999; E-commerce store from ₹44,999. Payment is usually 50% to start and 50% before launch, with a GST invoice.
 - [How we work](https://jayeskumar.github.io/takeuonline/#contact): a free discovery call, a clickable design to review, build and testing on real phones, then launch and ongoing support.
+
+## Products
+
+- [Kadai (கடை)](https://jayeskumar.github.io/takeuonline/kadai/): Tamil-first billing, stock, GST and UPI software for shops (general stores, supermarkets, textiles, pharmacies, footwear, hardware, bakeries). GST billing by keyboard, barcode or touch, a UPI QR on every bill, batches and expiry, StockSense reorder suggestions, khata with WhatsApp reminders, and GSTR-1 and 3B ready for the GST portal. Kadai Server runs on the shop's own PC without internet, from ₹7,999 one-time (Standard ₹14,999, Pro ₹24,999). Kadai Cloud starts free, with Valarchi at ₹299 a month and Peru at ₹799 a month. Prices exclude GST.
 
 ## Website templates
 

@@ -1,0 +1,125 @@
+/* =========================================================
+   SaasMinds — products (Kadai) on the homepage and kadai/
+   Kadai keeps its own colours (teal + amber) as accents.
+   ========================================================= */
+:root { --k-teal: #0f766e; --k-teal-2: #14b8a6; --k-deep: #134e4a; --k-amber: #f59e0b; --k-soft: #e6f6f3; }
+:root[data-theme="dark"] { --k-soft: #10302d; }
+
+/* ---------- Browser frame with a screenshot ---------- */
+.pd-browser {
+  position: relative; border-radius: 18px; overflow: hidden; background: var(--card);
+  border: 1px solid var(--line); box-shadow: 0 40px 70px -40px rgba(10, 14, 30, .55);
+}
+.pd-bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--card) 85%, var(--line)); }
+.pd-bar i { width: 10px; height: 10px; border-radius: 50%; background: #e5e7eb; }
+.pd-bar i:nth-child(1) { background: #ff5f57; } .pd-bar i:nth-child(2) { background: #febc2e; } .pd-bar i:nth-child(3) { background: #28c840; }
+.pd-bar span { margin-left: 10px; font-size: .74rem; font-weight: 600; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pd-browser img { display: block; width: 100%; height: auto; }
+
+/* Floating notes on the screenshot (same look as the hero notes) */
+.pd-visual { position: relative; }
+.v2 .pd-visual .hx-note.k1 { left: -26px; bottom: 34px; }
+.v2 .pd-visual .hx-note.k2 { right: -18px; top: 64px; animation-delay: -2s; }
+.v2 .pd-visual .hx-note.k3 { right: 18%; bottom: -22px; animation-delay: -4s; }
+.v2 .hx-note .kt { background: var(--k-teal); }
+.v2 .hx-note .ka { background: var(--k-amber); }
+.v2 .hx-note .ic.kt svg, .v2 .hx-note .ic.ka svg { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------- Product badge ---------- */
+.pd-badge { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 18px; padding: 6px 14px 6px 6px; border-radius: 999px; background: var(--k-soft); color: var(--k-teal); font-weight: 700; font-size: .88rem; }
+:root[data-theme="dark"] .pd-badge { color: #5eead4; }
+.pd-badge img { width: 30px; height: 30px; border-radius: 9px; }
+.pd-badge .ta { font-weight: 600; opacity: .85; }
+
+/* ---------- Homepage: products section ---------- */
+.v2 .prod-sec { background: var(--bg); padding-top: 0; }
+.prod-card {
+  display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(28px, 5vw, 64px); align-items: center;
+  padding: clamp(24px, 4vw, 48px); border-radius: 32px;
+  background: linear-gradient(135deg, var(--k-soft), color-mix(in srgb, var(--k-soft) 40%, var(--card)));
+  border: 1px solid color-mix(in srgb, var(--k-teal) 14%, transparent);
+}
+.prod-card h3 { font-size: clamp(1.7rem, 3vw, 2.5rem); line-height: 1.1; letter-spacing: -.035em; margin: 0 0 14px; }
+.prod-card h3 .hl { color: var(--k-teal); }
+:root[data-theme="dark"] .prod-card h3 .hl { color: #5eead4; }
+.prod-card .pd-desc { color: var(--muted); margin: 0 0 20px; max-width: 34em; }
+.pd-points { list-style: none; padding: 0; margin: 0 0 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; }
+.pd-points li { display: flex; gap: 10px; align-items: flex-start; font-weight: 600; font-size: .93rem; color: var(--ink); }
+.pd-points svg { width: 18px; height: 18px; flex: none; margin-top: 2px; fill: none; stroke: var(--k-teal); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.pd-cta { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.btn-kadai { background: var(--k-teal); color: #fff; box-shadow: 0 14px 30px -14px color-mix(in srgb, var(--k-teal) 80%, transparent); }
+.btn-kadai:hover { background: var(--k-deep); color: #fff; }
+.pd-price { margin: 16px 0 0; font-size: .88rem; color: var(--muted); }
+.pd-price b { color: var(--ink); }
+.pd-verticals { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; list-style: none; padding: 0; }
+.pd-verticals li { font-size: .8rem; font-weight: 700; padding: 7px 13px; border-radius: 999px; background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+.pd-more { margin: 22px 0 0; text-align: center; color: var(--muted); font-size: .95rem; }
+
+/* Hero: product pill */
+.hx-prod { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; padding: 6px 14px 6px 6px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-size: .88rem; font-weight: 600; text-decoration: none; transition: border-color .2s, transform .2s; }
+.hx-prod:hover { border-color: var(--k-teal); transform: translateY(-1px); text-decoration: none; }
+.hx-prod b { background: var(--k-teal); color: #fff; font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; padding: 4px 9px; border-radius: 999px; }
+.hx-prod span { color: var(--k-teal); }
+:root[data-theme="dark"] .hx-prod span { color: #5eead4; }
+
+/* ---------- Kadai page ---------- */
+.k-hero { padding: clamp(116px, 13vw, 148px) 0 clamp(40px, 6vw, 80px); }
+.k-hero-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: clamp(28px, 5vw, 60px); align-items: center; }
+.k-title { font-size: clamp(2.8rem, 6.4vw, 5.2rem); line-height: .98; letter-spacing: -.05em; margin: 0 0 18px; }
+.k-title .ta { display: block; font-size: .62em; letter-spacing: -.01em; color: var(--k-teal); margin-top: 8px; }
+:root[data-theme="dark"] .k-title .ta { color: #5eead4; }
+.k-lead { font-size: 1.12rem; color: var(--muted); max-width: 33em; margin: 0 0 28px; }
+.k-lead-ta { display: block; margin-top: 6px; font-size: .95rem; }
+.k-hero .pd-cta { margin-bottom: 18px; }
+.k-trust { display: flex; flex-wrap: wrap; gap: 8px 18px; list-style: none; padding: 0; margin: 0; font-size: .88rem; font-weight: 600; color: var(--ink); }
+.k-trust li::before { content: "✓"; color: var(--k-teal); font-weight: 800; margin-right: 7px; }
+
+/* Feature cards reuse the stacking .svc cards; their panel holds a screenshot */
+.v2 .svc .svc-panel.k-shot { padding: 0; overflow: hidden; min-height: 0; background: var(--card); border: 1px solid color-mix(in srgb, var(--ink) 8%, transparent); box-shadow: 0 24px 40px -30px rgba(10, 14, 30, .5); }
+.v2 .svc .svc-panel.k-shot img { display: block; width: 100%; height: auto; }
+.v2 .svc .svc-main .svc-ta { display: block; margin: -4px 0 12px; font-size: .92rem; font-weight: 700; color: inherit; }
+
+/* Video */
+.k-video-sec { background: var(--bg); }
+.k-video { position: relative; border-radius: 26px; overflow: hidden; background: #0b2e2b; box-shadow: 0 40px 80px -40px rgba(10, 14, 30, .6); aspect-ratio: 16 / 9; }
+.k-video video { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Two ways to run */
+.k-two { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.k-way { position: relative; padding: clamp(24px, 3.4vw, 36px); border-radius: 28px; background: var(--card); border: 1px solid var(--line); }
+.k-way.lead { background: linear-gradient(150deg, var(--k-soft), var(--card) 70%); border-color: color-mix(in srgb, var(--k-teal) 25%, var(--line)); }
+.k-way .way-badge { position: absolute; top: 22px; right: 22px; }
+.k-way h3 { font-size: clamp(1.5rem, 2.4vw, 1.9rem); letter-spacing: -.03em; margin: 0 0 6px; }
+.k-way > p { color: var(--muted); margin: 0 0 18px; }
+.k-way ul { list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 9px; }
+.k-way li { display: flex; gap: 10px; font-weight: 600; font-size: .93rem; color: var(--ink); }
+.k-way li::before { content: "✓"; color: var(--k-teal); font-weight: 800; }
+.k-way img { display: block; width: 100%; border-radius: 16px; border: 1px solid var(--line); margin-top: 6px; }
+
+/* Pricing groups */
+.k-plans-title { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 18px; }
+.k-plans-title h3 { font-size: clamp(1.4rem, 2.4vw, 1.8rem); letter-spacing: -.03em; margin: 0; }
+.k-plans-title p { margin: 0; color: var(--muted); font-size: .92rem; }
+.k-plans + .k-plans-title { margin-top: clamp(40px, 6vw, 64px); }
+.v2 .ways.k-cloud .way { min-height: 0; }
+.k-addons { margin-top: clamp(36px, 5vw, 56px); padding: clamp(22px, 3vw, 32px); border-radius: 24px; background: var(--card); border: 1px solid var(--line); }
+.k-addons h3 { margin: 0 0 14px; font-size: 1.2rem; }
+.k-addons ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 28px; }
+.k-addons li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px dashed var(--line); font-size: .93rem; color: var(--ink); }
+.k-addons li b { white-space: nowrap; font-family: var(--display); }
+.k-note { margin: 18px 0 0; color: var(--muted); font-size: .88rem; }
+.k-note a, .pd-more a { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+
+@media (max-width: 960px) {
+  .prod-card, .k-hero-grid, .k-two { grid-template-columns: 1fr; }
+  .pd-visual { margin: 10px 8px 24px; }
+  .v2 .pd-visual .hx-note.k1 { left: -6px; bottom: 14px; }
+  .v2 .pd-visual .hx-note.k2 { right: -6px; top: 40px; }
+  .v2 .pd-visual .hx-note.k3 { display: none; }
+}
+@media (max-width: 720px) {
+  .pd-points, .k-addons ul { grid-template-columns: 1fr; }
+  .v2 .pd-visual .hx-note { padding: 8px 12px 8px 8px; font-size: .74rem; }
+  .v2 .pd-visual .hx-note .ic { width: 30px; height: 30px; }
+  .prod-card { border-radius: 24px; }
+}

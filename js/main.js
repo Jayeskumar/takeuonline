@@ -229,6 +229,22 @@ if (chosenTemplate) {
   }
 }
 
+/* ---------- Prefill from the Kadai page ("Book a free demo": ?product=Kadai) ---------- */
+const chosenProduct = new URLSearchParams(location.search).get("product");
+if (chosenProduct && form) {
+  const plan = new URLSearchParams(location.search).get("plan");
+  // The homepage form has one Kadai option; the Kadai page splits it into Server and Cloud.
+  const offered = [...form.querySelectorAll(".chip-opt input")].map((b) => b.value);
+  form.elements.service.value = offered.includes("Kadai billing software")
+    ? "Kadai billing software"
+    : /^(thodakkam|valarchi|peru)$/i.test(plan || "") ? "Kadai Cloud" : "Kadai Server (shop PC)";
+  if (!form.elements.message.value) {
+    form.elements.message.value = plan
+      ? `I'm interested in Kadai ${plan}. Please show me a free demo for my shop.`
+      : "I'd like a free demo of Kadai billing software for my shop.";
+  }
+}
+
 /* ---------- Contact form → WhatsApp or email ---------- */
 const statusEl = form.querySelector(".form-status");
 const emailjsReady = () => Boolean(EMAILJS.serviceId && EMAILJS.templateId && EMAILJS.publicKey);
@@ -278,7 +294,7 @@ form.addEventListener("submit", async (e) => {
   ].filter(Boolean);
   const text = lines.join("\n");
   const openMailApp = () => {
-    const subject = `Website enquiry — ${val("business") || val("name")}`;
+    const subject = `Enquiry — ${val("business") || val("name")}`;
     window.location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
   };
 
