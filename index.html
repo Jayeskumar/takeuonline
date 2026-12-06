@@ -3,53 +3,323 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SaasMinds Solutions | Website Design &amp; Development Company in India</title>
-  <meta name="description" content="SaasMinds Solutions is a Tamil Nadu-based website design and development company serving businesses across India — Chennai, Bengaluru, Mumbai, Delhi, Hyderabad, Kochi and beyond. Mobile-first websites, e-commerce stores, web apps, SEO and multilingual sites.">
-  <meta name="keywords" content="website design company India, web development India, website design Tamil Nadu, web design Chennai, website design Coimbatore, web design Madurai, website company Trichy, web design Salem, website design Tiruppur, web design Erode, website design Tirunelveli, website company Bengaluru, web design Mumbai, website developer Delhi, Hyderabad web design, e-commerce website India, Tamil website, Hindi website, SEO India">
-  <meta name="theme-color" content="#1e1b4b">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="SaasMinds Solutions — Websites that grow businesses across India">
-  <meta property="og:description" content="Mobile-first websites, online stores and web apps for businesses across India, designed and built in Tamil Nadu.">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="manifest" href="manifest.webmanifest">
+  <title>Website Design &amp; App Development Company in India | SaasMinds</title>
+  <meta name="description" content="SaasMinds builds fast, mobile-first websites, online stores, web apps and mobile apps for businesses across India. Based in Tamil Nadu. From ₹9,999.">
+  <meta name="theme-color" content="#0d1440">
   <link rel="canonical" href="https://jayeskumar.github.io/takeuonline/">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SaasMinds Solutions">
+  <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="https://jayeskumar.github.io/takeuonline/">
-  <meta property="og:image" content="https://jayeskumar.github.io/takeuonline/assets/og-image.png">
+  <meta property="og:title" content="SaasMinds Solutions: Websites that grow businesses across India">
+  <meta property="og:description" content="Mobile-first websites, online stores, web apps and mobile apps for businesses across India, designed and built in Tamil Nadu.">
+  <meta property="og:image" content="https://jayeskumar.github.io/takeuonline/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SaasMinds Solutions: websites, apps and online stores that bring real customers">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SaasMinds Solutions: Websites that grow businesses across India">
+  <meta name="twitter:description" content="Mobile-first websites, online stores, web apps and mobile apps for businesses across India.">
+  <meta name="twitter:image" content="https://jayeskumar.github.io/takeuonline/assets/og-image.jpg">
+  <link rel="apple-touch-icon" href="assets/logo-mark.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script>document.documentElement.classList.add("js");</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem("sq-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css?v=20261124a">
+  <link rel="stylesheet" href="css/motion.css?v=20261122g">
+  <link rel="stylesheet" href="css/home.css?v=20261124a">
+  <!-- "loading" shows the short intro loader on desktop only, once per browser session. Phones and tablets
+       (what Google measures for rankings) and repeat views open instantly, which keeps page speed / LCP fast.
+       The timer is a failsafe so the page can never stay covered. -->
+  <script>(function(d){var r=d.documentElement,show=true;r.classList.add("js");try{show=sessionStorage.getItem("sq-intro")!=="1"}catch(e){}if(window.matchMedia&&matchMedia("(max-width: 900px), (pointer: coarse)").matches)show=false;if(!show)return;r.classList.add("loading");window.__sqLoaderFailsafe=setTimeout(function(){r.classList.remove("loading");var l=d.getElementById("loader");if(l)l.remove()},5000)})(document);</script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "SaasMinds Solutions",
-    "description": "Website design and development company based in Tamil Nadu, serving businesses across India.",
-    "areaServed": [{ "@type": "Country", "name": "India" }, { "@type": "State", "name": "Tamil Nadu" }, { "@type": "City", "name": "Chennai" }, { "@type": "City", "name": "Coimbatore" }, { "@type": "City", "name": "Madurai" }, { "@type": "City", "name": "Tiruchirappalli" }, { "@type": "City", "name": "Salem" }, { "@type": "City", "name": "Tiruppur" }, { "@type": "City", "name": "Erode" }, { "@type": "City", "name": "Tirunelveli" }, { "@type": "City", "name": "Vellore" }, { "@type": "City", "name": "Thoothukudi" }],
-    "address": { "@type": "PostalAddress", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
-    "priceRange": "₹₹"
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jayeskumar.github.io/takeuonline/#organization",
+      "name": "SaasMinds Solutions",
+      "alternateName": "SaasMinds",
+      "url": "https://jayeskumar.github.io/takeuonline/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://jayeskumar.github.io/takeuonline/assets/logo-mark.png",
+        "width": 1254,
+        "height": 1254
+      },
+      "image": "https://jayeskumar.github.io/takeuonline/assets/og-image.jpg",
+      "slogan": "Think. Build. Grow.",
+      "description": "Website design and development company based in Tamil Nadu, India, building websites, e-commerce stores, web apps and mobile apps for businesses across India.",
+      "email": "hello@saasminds.example",
+      "telephone": "+910000000000",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "telephone": "+910000000000",
+        "email": "hello@saasminds.example",
+        "areaServed": "IN",
+        "availableLanguage": [
+          "English",
+          "Tamil",
+          "Hindi"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jayeskumar.github.io/takeuonline/#website",
+      "url": "https://jayeskumar.github.io/takeuonline/",
+      "name": "SaasMinds Solutions",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://jayeskumar.github.io/takeuonline/#organization"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://jayeskumar.github.io/takeuonline/#business",
+      "name": "SaasMinds Solutions",
+      "url": "https://jayeskumar.github.io/takeuonline/",
+      "image": "https://jayeskumar.github.io/takeuonline/assets/og-image.jpg",
+      "logo": "https://jayeskumar.github.io/takeuonline/assets/logo-mark.png",
+      "email": "hello@saasminds.example",
+      "telephone": "+910000000000",
+      "priceRange": "₹9,999 – ₹44,999+",
+      "currenciesAccepted": "INR",
+      "paymentAccepted": "UPI, Bank transfer, Cheque",
+      "parentOrganization": {
+        "@id": "https://jayeskumar.github.io/takeuonline/#organization"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "Tamil Nadu",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "State",
+          "name": "Tamil Nadu"
+        },
+        {
+          "@type": "City",
+          "name": "Chennai"
+        },
+        {
+          "@type": "City",
+          "name": "Coimbatore"
+        },
+        {
+          "@type": "City",
+          "name": "Madurai"
+        },
+        {
+          "@type": "City",
+          "name": "Tiruchirappalli"
+        },
+        {
+          "@type": "City",
+          "name": "Salem"
+        },
+        {
+          "@type": "City",
+          "name": "Tiruppur"
+        },
+        {
+          "@type": "City",
+          "name": "Erode"
+        },
+        {
+          "@type": "City",
+          "name": "Tirunelveli"
+        },
+        {
+          "@type": "City",
+          "name": "Vellore"
+        },
+        {
+          "@type": "City",
+          "name": "Thoothukudi"
+        }
+      ],
+      "knowsLanguage": [
+        "en",
+        "ta",
+        "hi"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Website and app development services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Business website design",
+              "description": "Professional, mobile-first websites for shops, clinics, schools, builders, restaurants and service businesses."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "E-commerce store development",
+              "description": "Online stores with UPI, card and COD payments via Razorpay or PhonePe, inventory, shipping and order tracking."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web app and SaaS development",
+              "description": "Custom web apps, dashboards, booking systems, CRMs and portals."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mobile app development",
+              "description": "Android and iPhone apps for bookings, orders, loyalty and delivery."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "SEO and Google Business Profile",
+              "description": "Local SEO for near-me searches, Google Business Profile setup and enquiry tracking."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Indian language websites",
+              "description": "Websites in Tamil, Hindi and other Indian languages with a language switch."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hosting, domain and website care",
+              "description": "Domains, SSL, business email, backups, security updates and content changes."
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Starter package",
+            "price": "9999",
+            "priceCurrency": "INR",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 9999,
+              "priceCurrency": "INR"
+            },
+            "description": "Starter website package for small shops and professionals, from ₹9,999."
+          },
+          {
+            "@type": "Offer",
+            "name": "Business package",
+            "price": "24999",
+            "priceCurrency": "INR",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 24999,
+              "priceCurrency": "INR"
+            },
+            "description": "Business website package for growing businesses that want leads, from ₹24,999."
+          },
+          {
+            "@type": "Offer",
+            "name": "E-commerce package",
+            "price": "44999",
+            "priceCurrency": "INR",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": 44999,
+              "priceCurrency": "INR"
+            },
+            "description": "E-commerce store package, from ₹44,999."
+          }
+        ]
+      }
+    }
+  ]
+}
   </script>
 </head>
-<body>
+<body class="v2">
+  <!-- Shared logo gradients + symbol (used by the inline logo marks) -->
+  <svg class="sq-defs" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+    <defs>
+      <linearGradient id="sqg-tl" gradientUnits="userSpaceOnUse" x1="32" y1="14" x2="46" y2="66"><stop offset="0" stop-color="#2bc0ff"/><stop offset="1" stop-color="#0b5cff"/></linearGradient>
+      <linearGradient id="sqg-tr" gradientUnits="userSpaceOnUse" x1="54" y1="66" x2="70" y2="14"><stop offset="0" stop-color="#6a2cf6"/><stop offset="1" stop-color="#c73cf6"/></linearGradient>
+      <linearGradient id="sqg-l" gradientUnits="userSpaceOnUse" x1="8" y1="92" x2="24" y2="12"><stop offset="0" stop-color="#00f0d0"/><stop offset="1" stop-color="#0aa2f5"/></linearGradient>
+      <linearGradient id="sqg-r" gradientUnits="userSpaceOnUse" x1="76" y1="12" x2="92" y2="92"><stop offset="0" stop-color="#0838dc"/><stop offset="1" stop-color="#1f6cff"/></linearGradient>
+      <!-- Loader cube faces (gradients run in each face's own square) -->
+      <linearGradient id="lg-top-a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2bc0ff"/><stop offset="1" stop-color="#0b5cff"/></linearGradient>
+      <linearGradient id="lg-top-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a2cf6"/><stop offset="1" stop-color="#c73cf6"/></linearGradient>
+      <linearGradient id="lg-left" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#00f0d0"/><stop offset="1" stop-color="#0aa2f5"/></linearGradient>
+      <linearGradient id="lg-front" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0838dc"/><stop offset="1" stop-color="#1f6cff"/></linearGradient>
+      <linearGradient id="lg-h1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6fb5"/><stop offset="1" stop-color="#9b2cf5"/></linearGradient>
+      <linearGradient id="lg-h2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a5cff"/><stop offset="1" stop-color="#2a1fb8"/></linearGradient>
+      <linearGradient id="lg-h3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22e3c4"/><stop offset="1" stop-color="#0a8bd8"/></linearGradient>
+      <linearGradient id="sqg-ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06c3e6"/><stop offset=".5" stop-color="#1a4ff0"/><stop offset="1" stop-color="#9b2cf5"/></linearGradient>
+      <symbol id="sq-logo" viewBox="0 2 100 100">
+        <g stroke-width="8" stroke-linejoin="round">
+          <polygon points="31.5 14.5 43.6 37 43.6 66 31.5 43.5" fill="url(#sqg-tl)" stroke="url(#sqg-tl)"/>
+          <polygon points="68.5 14.5 56.4 37 56.4 66 68.5 43.5" fill="url(#sqg-tr)" stroke="url(#sqg-tr)"/>
+          <polygon points="8.4 20.5 22 12.3 22 91.7 8.4 91.7" fill="url(#sqg-l)" stroke="url(#sqg-l)"/>
+          <polygon points="78 12.3 91.6 20.5 91.6 91.7 78 91.7" fill="url(#sqg-r)" stroke="url(#sqg-r)"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ INTRO LOADER ============ -->
+  <div class="loader" id="loader" role="status" aria-label="Loading SaasMinds Solutions">
+    <div class="loader-bg"></div>
+    <div class="loader-inner" aria-hidden="true">
+      <div class="loader-stage">
+        <span class="lc-ring"></span>
+        <div class="loader-cube"></div>
+        <svg class="loader-mark sq-mark" viewBox="0 2 100 100"><g class="sq-spin" stroke-width="8" stroke-linejoin="round"><polygon class="sq-p sq-tl" points="31.5 14.5 43.6 37 43.6 66 31.5 43.5" fill="url(#sqg-tl)" stroke="url(#sqg-tl)"/><polygon class="sq-p sq-tr" points="68.5 14.5 56.4 37 56.4 66 68.5 43.5" fill="url(#sqg-tr)" stroke="url(#sqg-tr)"/><polygon class="sq-p sq-l" points="8.4 20.5 22 12.3 22 91.7 8.4 91.7" fill="url(#sqg-l)" stroke="url(#sqg-l)"/><polygon class="sq-p sq-r" points="78 12.3 91.6 20.5 91.6 91.7 78 91.7" fill="url(#sqg-r)" stroke="url(#sqg-r)"/></g></svg>
+        <span class="loader-glow"></span>
+      </div>
+      <p class="loader-word"><span style="--i:0">S</span><span style="--i:1">a</span><span style="--i:2">a</span><span style="--i:3">s</span><span class="q" style="--i:4;--j:0">M</span><span class="q" style="--i:5;--j:.75">i</span><span class="q" style="--i:6;--j:1.5">n</span><span class="q" style="--i:7;--j:2.25">d</span><span class="q" style="--i:8;--j:3">s</span></p>
+      <p class="loader-tag">Think · Build · Grow</p>
+      <div class="loader-bar"><i></i></div>
+    </div>
+    <p class="loader-hint" aria-hidden="true">Tap anywhere to skip</p>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ============ HEADER ============ -->
   <header class="site-header" id="top">
     <div class="container nav-wrap">
       <a href="#top" class="brand" aria-label="SaasMinds Solutions home">
-        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
-          <rect width="64" height="64" rx="18" fill="var(--brand)"/><path d="M16 44.8 24.8 20.8 32 37.6 39.2 20.8 48 44.8" fill="none" stroke="var(--accent)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.8" cy="20.8" r="4.4" fill="#fff"/><circle cx="39.2" cy="20.8" r="4.4" fill="#fff"/>
-        </svg>
-        <span class="brand-text">Saas<strong>Minds</strong><small>Solutions</small></span>
+        <svg class="brand-mark sq-mark" viewBox="0 2 100 100" width="40" height="40" aria-hidden="true" focusable="false"><g class="sq-spin" stroke-width="8" stroke-linejoin="round"><polygon class="sq-p sq-tl" points="31.5 14.5 43.6 37 43.6 66 31.5 43.5" fill="url(#sqg-tl)" stroke="url(#sqg-tl)"/><polygon class="sq-p sq-tr" points="68.5 14.5 56.4 37 56.4 66 68.5 43.5" fill="url(#sqg-tr)" stroke="url(#sqg-tr)"/><polygon class="sq-p sq-l" points="8.4 20.5 22 12.3 22 91.7 8.4 91.7" fill="url(#sqg-l)" stroke="url(#sqg-l)"/><polygon class="sq-p sq-r" points="78 12.3 91.6 20.5 91.6 91.7 78 91.7" fill="url(#sqg-r)" stroke="url(#sqg-r)"/></g></svg>
+        <span class="brand-text">Saas<strong>Minds</strong><small>Think · Build · Grow</small></span>
       </a>
 
+<button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Dark theme" title="Switch light / dark theme">
+        <span class="tt-knob" aria-hidden="true"></span>
+        <svg class="tt-sun" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="tt-moon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+      </button>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -57,13 +327,11 @@
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="#services">Services</a></li>
-          <li><a href="#work">Our Work</a></li>
-          <li><a href="templates/">Templates</a></li>
+          <li><a href="#templates">Templates</a></li>
           <li><a href="#pricing">Pricing</a></li>
-          <li><a href="#about">About</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
-        <a href="#contact" class="btn btn-primary btn-sm">Get a free quote</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Get a quote</a>
       </nav>
     </div>
   </header>
@@ -71,392 +339,428 @@
   <main id="main">
 
     <!-- ============ HERO ============ -->
-    <section class="hero">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span class="dot"></span> Based in Tamil Nadu · Serving all of India</p>
-          <h1>Websites that bring <span class="grad">real customers</span> to your business.</h1>
-          <p class="lead">From Chennai to Chandigarh, Kochi to Kolkata, we design and build fast, mobile-first websites, online stores and web apps — in English, Tamil, Hindi or your customers' own language — so businesses across India can be found, trusted and chosen online.</p>
-          <div class="hero-cta">
-            <a href="#contact" class="btn btn-primary">Start your project</a>
-            <a href="#work" class="btn btn-ghost">See what we build →</a>
+    <section class="hero hx">
+      <div class="container hx-grid">
+        <div class="hx-copy">
+          <p class="hx-kicker"><span class="dot"></span> Website and app studio in Tamil Nadu, working across India</p>
+          <h1 class="hx-title no-split">
+            <span class="sr-only">We build websites, online stores, mobile apps and web apps that bring real customers.</span>
+            <span aria-hidden="true">We build</span>
+            <span class="hx-rot" aria-hidden="true"><span class="hx-word">websites</span></span>
+            <span aria-hidden="true">that bring customers</span>
+          </h1>
+          <p class="hx-lead">Fast, mobile-first websites, online stores and apps for Indian businesses. Designed, built and looked after by one team.</p>
+          <div class="hx-cta">
+            <a href="#contact" class="btn btn-primary">Send a project brief</a>
+            <a href="#templates" class="btn btn-ghost">See our templates</a>
           </div>
-          <ul class="hero-points">
-            <li>Mobile-first design</li>
-            <li>Google-ready SEO</li>
-            <li>Pan-India service</li>
-          </ul>
         </div>
 
-        <div class="hero-visual reveal" aria-hidden="true">
-          <div class="browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span>yourbusiness.in</span></div>
-            <div class="browser-body">
-              <div class="mock-nav"><b></b><span></span><span></span><span></span></div>
-              <div class="mock-hero">
-                <div class="mock-lines"><b></b><span></span><span class="short"></span><em></em></div>
-                <div class="mock-img"></div>
-              </div>
-              <div class="mock-cards"><div></div><div></div><div></div></div>
-            </div>
+        <div class="hx-visual" aria-hidden="true">
+                    <div class="hx-phone p1"><img src="assets/hero/bakery.jpg" alt="" width="520" height="1040" fetchpriority="high"></div>
+          <div class="hx-phone p2"><img src="assets/hero/jewellery.jpg" alt="" width="520" height="1040"></div>
+          <div class="hx-note n1">
+            <span class="ic wa"><svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm5.8 15.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5z"/></svg></span>
+            <div><b>New enquiry</b><small>"Need a 1 kg cake for Saturday"</small></div>
           </div>
-          <div class="float-card fc-1">
-            <span class="fc-icon">📱</span>
-            <div><strong>Looks great</strong><small>on every phone</small></div>
+          <div class="hx-note n2">
+            <span class="ic upi">₹</span>
+            <div><b>Order paid · UPI</b><small>₹1,250 · Golden Crust</small></div>
           </div>
-          <div class="float-card fc-2">
-            <span class="fc-icon">⚡</span>
-            <div><strong>Loads fast</strong><small>even on 4G</small></div>
+          <div class="hx-note n3">
+            <span class="ic g">G</span>
+            <div><b>Top result on Google</b><small>"jewellers near me"</small></div>
           </div>
-          <div class="float-card fc-3">
-            <span class="fc-icon">💬</span>
-            <div><strong>WhatsApp leads</strong><small>straight to you</small></div>
-          </div>
+        </div>
+      </div>
+
+      <!-- Cities strip (kept from the previous design) -->
+      <div class="container cities hx-strip" aria-label="Cities we serve">
+        <p>Serving businesses across India</p>
+        <div class="marquee">
+          <ul class="marquee-track">
+            <li>Chennai</li><li>Bengaluru</li><li>Mumbai</li><li>Salem</li><li>Hyderabad</li><li>Kolkata</li><li>Pune</li><li>Ahmedabad</li><li>Coimbatore</li><li>Kochi</li><li>Jaipur</li><li>Lucknow</li><li>Madurai</li><li>Chandigarh</li><li>Indore</li><li>Bhubaneswar</li><li>Tiruchirappalli</li><li>Mysuru</li><li>Nagpur</li><li>Surat</li>
+            <li aria-hidden="true">Chennai</li><li aria-hidden="true">Bengaluru</li><li aria-hidden="true">Mumbai</li><li aria-hidden="true">Salem</li><li aria-hidden="true">Hyderabad</li><li aria-hidden="true">Kolkata</li><li aria-hidden="true">Pune</li><li aria-hidden="true">Ahmedabad</li><li aria-hidden="true">Coimbatore</li><li aria-hidden="true">Kochi</li><li aria-hidden="true">Jaipur</li><li aria-hidden="true">Lucknow</li><li aria-hidden="true">Madurai</li><li aria-hidden="true">Chandigarh</li><li aria-hidden="true">Indore</li><li aria-hidden="true">Bhubaneswar</li><li aria-hidden="true">Tiruchirappalli</li><li aria-hidden="true">Mysuru</li><li aria-hidden="true">Nagpur</li><li aria-hidden="true">Surat</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- ============ CITIES STRIP ============ -->
-    <section class="cities" aria-label="Cities we serve">
+    <!-- ============ STATEMENT BAND ============ -->
+    <section class="band" aria-label="How we work">
       <div class="container">
-        <p>Serving businesses across India</p>
-        <div class="marquee">
-          <ul class="marquee-track">
-            <li>Chennai</li><li>Bengaluru</li><li>Mumbai</li><li>Delhi NCR</li><li>Hyderabad</li><li>Kolkata</li><li>Pune</li><li>Ahmedabad</li><li>Coimbatore</li><li>Kochi</li><li>Jaipur</li><li>Lucknow</li><li>Madurai</li><li>Chandigarh</li><li>Indore</li><li>Visakhapatnam</li><li>Bhubaneswar</li><li>Guwahati</li><li>Tiruchirappalli</li><li>Mysuru</li><li>Nagpur</li><li>Surat</li>
-            <li aria-hidden="true">Chennai</li><li aria-hidden="true">Bengaluru</li><li aria-hidden="true">Mumbai</li><li aria-hidden="true">Delhi NCR</li><li aria-hidden="true">Hyderabad</li><li aria-hidden="true">Kolkata</li><li aria-hidden="true">Pune</li><li aria-hidden="true">Ahmedabad</li><li aria-hidden="true">Coimbatore</li><li aria-hidden="true">Kochi</li><li aria-hidden="true">Jaipur</li><li aria-hidden="true">Lucknow</li><li aria-hidden="true">Madurai</li><li aria-hidden="true">Chandigarh</li><li aria-hidden="true">Indore</li><li aria-hidden="true">Visakhapatnam</li><li aria-hidden="true">Bhubaneswar</li><li aria-hidden="true">Guwahati</li><li aria-hidden="true">Tiruchirappalli</li><li aria-hidden="true">Mysuru</li><li aria-hidden="true">Nagpur</li><li aria-hidden="true">Surat</li>
-          </ul>
+        <p class="band-lines">
+          <span class="bl">Every page designed for phones</span>
+          <span class="bl">Every form tested</span>
+          <span class="bl">Every site ready for Google</span>
+          <span class="bl">Every client supported</span>
+        </p>
+        <div class="band-stats">
+          <div class="bs"><span class="bs-ic"><svg viewBox="0 0 24 24"><path d="M6 4h12M6 9h12M6 4c5 0 8 2 8 5s-3 5-8 5l7 6"/></svg></span><b class="num">₹9,999</b><span>starting price for a business website, one-time</span></div>
+          <div class="bs"><span class="bs-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><b class="num">7–10 days</b><span>to launch a Starter website once we have your content</span></div>
+          <div class="bs"><span class="bs-ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 10h8"/></svg></span><b class="num">2–3 days</b><span>to reply to your brief, from a person, not a bot</span></div>
         </div>
       </div>
     </section>
 
     <!-- ============ SERVICES ============ -->
-    <section class="section" id="services">
+    <section class="section svc-sec" id="services">
       <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">What we do</p>
-          <h2>Everything your business needs to win online</h2>
-          <p>One team for design, development, hosting and growth — no juggling five vendors.</p>
+        <div class="hx-head">
+          <h2>What we build<span class="dotc">.</span></h2>
+          <p>Pick one, or combine a few.</p>
         </div>
-
-        <div class="cards-grid">
-          <article class="card service reveal">
-            <div class="icon-tile">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/></svg>
+        <div class="svc-stack">
+          <article class="svc s1" style="--i:1">
+            <div class="svc-main">
+              <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/></svg></span>
+              <h3>Business Websites</h3>
+              <p>Professional, mobile-first sites for shops, clinics, schools, builders, restaurants and service businesses.</p>
+              <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Designed for phones first</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>WhatsApp &amp; call buttons</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Google-ready SEO</li></ul>
+              <a href="#contact" class="btn btn-dark btn-sm" data-service="Business website">Talk to us about this</a>
             </div>
-            <h3>Business Websites</h3>
-            <p>Professional, mobile-first sites for shops, clinics, schools, builders, restaurants and service businesses.</p>
+            <div class="svc-panel" aria-hidden="true">
+              <b class="svc-big">Page → Leads</b>
+              <span class="svc-chips"><i>HTML &amp; CSS</i><i>WordPress</i><i>React</i><i>Next.js</i></span>
+            </div>
           </article>
-          <article class="card service reveal">
-            <div class="icon-tile">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg>
+          <article class="svc s2" style="--i:2">
+            <div class="svc-main">
+              <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg></span>
+              <h3>E-commerce Stores</h3>
+              <p>Sell online across India with your own store, not just a marketplace listing.</p>
+              <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>UPI, cards &amp; COD payments</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Orders &amp; inventory</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Shipping &amp; tracking</li></ul>
+              <a href="#contact" class="btn btn-dark btn-sm" data-service="E-commerce store">Talk to us about this</a>
             </div>
-            <h3>E-commerce Stores</h3>
-            <p>Sell online with UPI, cards and COD via Razorpay or PhonePe, inventory, shipping and order tracking.</p>
+            <div class="svc-panel" aria-hidden="true">
+              <b class="svc-big">UPI ready</b>
+              <span class="svc-chips"><i>Shopify</i><i>WooCommerce</i><i>Razorpay</i><i>PhonePe</i></span>
+            </div>
           </article>
-          <article class="card service reveal">
-            <div class="icon-tile">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg>
+          <article class="svc s3" style="--i:3">
+            <div class="svc-main">
+              <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg></span>
+              <h3>Web Apps &amp; SaaS</h3>
+              <p>Custom web apps, dashboards, booking systems, CRMs and portals built around how your team works.</p>
+              <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Dashboards &amp; admin panels</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Booking &amp; CRM systems</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Secure logins &amp; roles</li></ul>
+              <a href="#contact" class="btn btn-dark btn-sm" data-service="Web app / SaaS">Talk to us about this</a>
             </div>
-            <h3>Web Apps &amp; SaaS</h3>
-            <p>Custom dashboards, booking systems, CRMs and portals built to fit the way your team actually works.</p>
+            <div class="svc-panel" aria-hidden="true">
+              <b class="svc-big">Built to fit</b>
+              <span class="svc-chips"><i>React</i><i>Node.js</i><i>Python</i><i>PostgreSQL</i></span>
+            </div>
           </article>
-          <article class="card service reveal">
-            <div class="icon-tile">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M8 11h6M11 8v6"/></svg>
+          <article class="svc s4" style="--i:4">
+            <div class="svc-main">
+              <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span>
+              <h3>Mobile Apps</h3>
+              <p>Android and iPhone apps for bookings, orders, loyalty and delivery, from one team.</p>
+              <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Android &amp; iPhone</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Play Store &amp; App Store release</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Push notifications</li></ul>
+              <a href="#contact" class="btn btn-dark btn-sm" data-service="Mobile app">Talk to us about this</a>
             </div>
-            <h3>SEO &amp; Google Business</h3>
-            <p>Rank for "near me" searches, set up Google Business Profile and track what brings in enquiries.</p>
+            <div class="svc-panel" aria-hidden="true">
+              <b class="svc-big">One codebase</b>
+              <span class="svc-chips"><i>Flutter</i><i>React Native</i><i>Kotlin</i><i>Swift</i></span>
+            </div>
           </article>
-          <article class="card service reveal">
-            <div class="icon-tile">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 3-3 7-7 8"/><path d="m12 21 4.5-10L21 21M13.5 18h6"/></svg>
+          <article class="svc s5" style="--i:5">
+            <div class="svc-main">
+              <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M8 11h6M11 8v6"/></svg></span>
+              <h3>SEO &amp; Google Business</h3>
+              <p>Show up when local customers search, and see which pages bring in enquiries.</p>
+              <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Google Business Profile setup</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>"Near me" local SEO</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Enquiry &amp; call tracking</li></ul>
+              <a href="#contact" class="btn btn-dark btn-sm" data-service="SEO &amp; Google">Talk to us about this</a>
             </div>
-            <h3>Indian Language Sites</h3>
-            <p>Reach customers in the language they think in — Tamil, Hindi and other Indian languages, with proper fonts and an easy language switch.</p>
+            <div class="svc-panel" aria-hidden="true">
+              <b class="svc-big">Near me</b>
+              <span class="svc-chips"><i>Search Console</i><i>Analytics</i><i>Business Profile</i><i>Schema</i></span>
+            </div>
           </article>
-          <article class="card service reveal">
-            <div class="icon-tile">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+          <article class="svc s6" style="--i:6">
+            <div class="svc-main">
+              <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 3-3 7-7 8"/><path d="m12 21 4.5-10L21 21M13.5 18h6"/></svg></span>
+              <h3>Indian Language Sites</h3>
+              <p>Reach customers in the language they think in, with proper fonts and an easy language switch.</p>
+              <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Tamil, Hindi &amp; more</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Fonts that read well on phones</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>One-tap language switch</li></ul>
+              <a href="#contact" class="btn btn-dark btn-sm" data-service="Indian language site">Talk to us about this</a>
             </div>
-            <h3>Hosting, Domain &amp; Care</h3>
-            <p>.in / .com domains, SSL, business email, backups, security updates and quick content changes.</p>
+            <div class="svc-panel" aria-hidden="true">
+              <b class="svc-big">தமிழ் · हिंदी</b>
+              <span class="svc-chips"><i>Tamil</i><i>Hindi</i><i>Malayalam</i><i>Telugu</i></span>
+            </div>
+          </article>
+          <article class="svc s7" style="--i:7">
+            <div class="svc-main">
+              <span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <h3>Hosting, Domain &amp; Care</h3>
+              <p>Domains, SSL, business email, backups, security updates and quick content changes.</p>
+              <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>.in / .com domain &amp; SSL</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Business email</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Backups &amp; updates</li></ul>
+              <a href="#contact" class="btn btn-dark btn-sm" data-service="Hosting &amp; care">Talk to us about this</a>
+            </div>
+            <div class="svc-panel" aria-hidden="true">
+              <b class="svc-big">Always on</b>
+              <span class="svc-chips"><i>SSL</i><i>Cloudflare</i><i>Google Workspace</i><i>Daily backups</i></span>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ WORK / SHOWCASE ============ -->
-    <section class="section section-alt" id="work">
+    <!-- ============ TEMPLATES / INDUSTRIES ============ -->
+    <section class="section tpl-sec" id="templates">
       <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Our work</p>
-          <h2>Built for businesses across India</h2>
-          <p>A look at the kinds of websites we design and develop.</p>
+        <div class="hx-head">
+          <h2>Ready-made designs<span class="dotc">.</span></h2>
+          <p>We start from patterns that already work in your industry, then make them yours: your logo, colours, photos and content.</p>
+        </div>
+        <div class="ind-chips">
+          <a href="templates/restaurant/index.html">Restaurant</a><a href="templates/cafe/index.html">Café</a><a href="templates/bakery/index.html">Bakery</a><a href="templates/hospital/index.html">Hospital &amp; clinic</a><a href="templates/labs-scans/index.html">Labs &amp; scans</a><a href="templates/pharmacy/index.html">Pharmacy</a><a href="templates/salon/index.html">Salon &amp; spa</a><a href="templates/school/index.html">School</a><a href="templates/gym/index.html">Gym</a><a href="templates/real-estate/index.html">Real estate</a><a href="templates/mobile-shop/index.html">Mobile shop</a><a href="templates/fashion/index.html">Fashion</a><a href="templates/jewellery/index.html">Jewellery</a><a href="templates/photography/index.html">Photography</a>
+        </div>
+        <div class="tslider" role="region" aria-roledescription="carousel" aria-label="Example website templates">
+          <ul class="ts-track" tabindex="0" aria-live="off">
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="1 of 14: Pharmacy" style="--tc:#0f9d76">
+              <a class="ts-thumb" href="templates/pharmacy/index.html" aria-label="Open the Pharmacy demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/pharmacy/index.html" title="Pharmacy template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Pharmacy</h3>
+                <p>Prescription upload, categories, offers and store locator.</p>
+                <div class="ts-actions"><a href="templates/pharmacy/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Pharmacy#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="2 of 14: Restaurant" style="--tc:#d4a24c">
+              <a class="ts-thumb" href="templates/restaurant/index.html" aria-label="Open the Restaurant demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/restaurant/index.html" title="Restaurant template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Restaurant</h3>
+                <p>Tabbed menu with ₹ prices, veg / non-veg marks and reservations.</p>
+                <div class="ts-actions"><a href="templates/restaurant/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Restaurant#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="3 of 14: Hospital &amp; Clinic" style="--tc:#0b63ce">
+              <a class="ts-thumb" href="templates/hospital/index.html" aria-label="Open the Hospital &amp; Clinic demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/hospital/index.html" title="Hospital &amp; Clinic template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Hospital &amp; Clinic</h3>
+                <p>Appointment booking, departments, doctors and health packages.</p>
+                <div class="ts-actions"><a href="templates/hospital/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Hospital#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="4 of 14: Diagnostic Labs &amp; Scans" style="--tc:#22d3ee">
+              <a class="ts-thumb" href="templates/labs-scans/index.html" aria-label="Open the Diagnostic Labs &amp; Scans demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/labs-scans/index.html" title="Diagnostic Labs &amp; Scans template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Diagnostic Labs &amp; Scans</h3>
+                <p>Test search, home sample collection, scan prices and reports.</p>
+                <div class="ts-actions"><a href="templates/labs-scans/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Labs%20%26%20Scans#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="5 of 14: Bakery &amp; Cake Shop" style="--tc:#b5651d">
+              <a class="ts-thumb" href="templates/bakery/index.html" aria-label="Open the Bakery &amp; Cake Shop demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/bakery/index.html" title="Bakery &amp; Cake Shop template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Bakery &amp; Cake Shop</h3>
+                <p>Bestsellers, custom cake orders and eggless tags.</p>
+                <div class="ts-actions"><a href="templates/bakery/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Bakery#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="6 of 14: Salon &amp; Spa" style="--tc:#e88d9b">
+              <a class="ts-thumb" href="templates/salon/index.html" aria-label="Open the Salon &amp; Spa demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/salon/index.html" title="Salon &amp; Spa template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Salon &amp; Spa</h3>
+                <p>Service price list, bridal packages, team and booking.</p>
+                <div class="ts-actions"><a href="templates/salon/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Salon%20%26%20Spa#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="7 of 14: School" style="--tc:#1d4ed8">
+              <a class="ts-thumb" href="templates/school/index.html" aria-label="Open the School demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/school/index.html" title="School template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>School</h3>
+                <p>Admissions, academics, facilities and a notice board.</p>
+                <div class="ts-actions"><a href="templates/school/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=School#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="8 of 14: Gym &amp; Fitness" style="--tc:#f97316">
+              <a class="ts-thumb" href="templates/gym/index.html" aria-label="Open the Gym &amp; Fitness demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/gym/index.html" title="Gym &amp; Fitness template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Gym &amp; Fitness</h3>
+                <p>Plans, class schedule, BMI calculator and free trials.</p>
+                <div class="ts-actions"><a href="templates/gym/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Gym%20%26%20Fitness#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="9 of 14: Real Estate &amp; Builders" style="--tc:#0f766e">
+              <a class="ts-thumb" href="templates/real-estate/index.html" aria-label="Open the Real Estate &amp; Builders demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/real-estate/index.html" title="Real Estate &amp; Builders template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Real Estate &amp; Builders</h3>
+                <p>Property filters, amenities, EMI calculator and site visits.</p>
+                <div class="ts-actions"><a href="templates/real-estate/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Real%20Estate#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="10 of 14: Mobile Shop" style="--tc:#2b59ff">
+              <a class="ts-thumb" href="templates/mobile-shop/index.html" aria-label="Open the Mobile Shop demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/mobile-shop/index.html" title="Mobile Shop template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Mobile Shop</h3>
+                <p>Phones with EMI, accessories, repairs and an exchange estimator.</p>
+                <div class="ts-actions"><a href="templates/mobile-shop/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Mobile%20Shop#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="11 of 14: Photography &amp; Films" style="--tc:#c9a46a">
+              <a class="ts-thumb" href="templates/photography/index.html" aria-label="Open the Photography &amp; Films demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/photography/index.html" title="Photography &amp; Films template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Photography &amp; Films</h3>
+                <p>Portfolio gallery, wedding packages and date booking.</p>
+                <div class="ts-actions"><a href="templates/photography/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Photography#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="12 of 14: Fashion &amp; Clothing" style="--tc:#c2571a">
+              <a class="ts-thumb" href="templates/fashion/index.html" aria-label="Open the Fashion &amp; Clothing demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/fashion/index.html" title="Fashion &amp; Clothing template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Fashion &amp; Clothing</h3>
+                <p>Shop by category, new arrivals, offers and tailoring bookings.</p>
+                <div class="ts-actions"><a href="templates/fashion/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Fashion%20%26%20Clothing#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="13 of 14: Café &amp; Coffee Shop" style="--tc:#3b2a20">
+              <a class="ts-thumb" href="templates/cafe/index.html" aria-label="Open the Café &amp; Coffee Shop demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/cafe/index.html" title="Café &amp; Coffee Shop template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Café &amp; Coffee Shop</h3>
+                <p>Coffee and food menu, events and table reservations.</p>
+                <div class="ts-actions"><a href="templates/cafe/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Cafe#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+            <li class="ts-slide" role="group" aria-roledescription="slide" aria-label="14 of 14: Jewellery Store" style="--tc:#6b1426">
+              <a class="ts-thumb" href="templates/jewellery/index.html" aria-label="Open the Jewellery Store demo"><span class="ts-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="ts-frame"><iframe data-src="templates/jewellery/index.html" title="Jewellery Store template preview" tabindex="-1" aria-hidden="true"></iframe></span></a>
+              <div class="ts-body">
+                <h3>Jewellery Store</h3>
+                <p>Today's gold rate, collections and a savings scheme calculator.</p>
+                <div class="ts-actions"><a href="templates/jewellery/index.html" class="btn btn-ghost btn-sm">Live demo</a><a href="index.html?template=Jewellery#contact" class="btn btn-primary btn-sm">Use this design</a></div>
+              </div>
+            </li>
+          </ul>
+          <button class="ts-nav ts-prev" type="button" aria-label="Previous templates">‹</button>
+          <button class="ts-nav ts-next" type="button" aria-label="Next templates">›</button>
+          <div class="ts-dots" role="group" aria-label="Choose slide"></div>
         </div>
 
-        <div class="filters reveal" role="tablist" aria-label="Filter projects">
-          <button class="filter active" data-filter="all" role="tab" aria-selected="true">All</button>
-          <button class="filter" data-filter="business" role="tab" aria-selected="false">Business</button>
-          <button class="filter" data-filter="store" role="tab" aria-selected="false">E-commerce</button>
-          <button class="filter" data-filter="app" role="tab" aria-selected="false">Web apps</button>
-        </div>
-
-        <div class="work-grid">
-          <article class="work reveal" data-cat="store">
-            <div class="work-thumb t-silk"><span>Silk Sarees</span></div>
-            <div class="work-info"><h3>Kanchipuram silk boutique</h3><p>Online store with UPI checkout &amp; WhatsApp orders</p><span class="tag">E-commerce</span></div>
-          </article>
-          <article class="work reveal" data-cat="business">
-            <div class="work-thumb t-clinic"><span>Care Clinic</span></div>
-            <div class="work-info"><h3>Multi-speciality clinic</h3><p>Doctor profiles &amp; appointment booking</p><span class="tag">Business</span></div>
-          </article>
-          <article class="work reveal" data-cat="app">
-            <div class="work-thumb t-textile"><span>Mill ERP</span></div>
-            <div class="work-info"><h3>Textile unit dashboard</h3><p>Orders, stock &amp; dispatch for a Tiruppur exporter</p><span class="tag">Web app</span></div>
-          </article>
-          <article class="work reveal" data-cat="business">
-            <div class="work-thumb t-food"><span>Cloud Kitchen</span></div>
-            <div class="work-info"><h3>Multi-city cloud kitchen</h3><p>Online ordering across outlets in several cities</p><span class="tag">Business</span></div>
-          </article>
-          <article class="work reveal" data-cat="store">
-            <div class="work-thumb t-organic"><span>Farm Fresh</span></div>
-            <div class="work-info"><h3>Organic products brand</h3><p>D2C store shipping pan-India with subscriptions</p><span class="tag">E-commerce</span></div>
-          </article>
-          <article class="work reveal" data-cat="app">
-            <div class="work-thumb t-school"><span>School Portal</span></div>
-            <div class="work-info"><h3>School management portal</h3><p>Admissions, fees &amp; parent updates</p><span class="tag">Web app</span></div>
-          </article>
-        </div>
-        <div class="work-cta reveal">
+        <div class="work-cta">
           <div>
-            <h3>See ready-made designs for your industry</h3>
-            <p>Live demo websites for pharmacies, restaurants, hospitals, diagnostic labs &amp; scan centres, bakeries, salons, schools, gyms and real estate, plus premium 3D and cinematic scroll-story designs for solar, IT, travel, jewellery, coffee and wedding businesses.</p>
+            <h3>See all designs side by side</h3>
+            <p>Filter by industry, open any demo and choose the one that fits your business.</p>
           </div>
-          <a href="templates/" class="btn btn-primary">Browse templates →</a>
+          <a href="templates/index.html" class="btn btn-primary">Browse all templates</a>
         </div>
       </div>
     </section>
 
-    <!-- ============ WHY US ============ -->
-    <section class="section" id="why">
-      <div class="container why-grid">
-        <div class="why-copy reveal">
-          <p class="eyebrow">Why SaasMinds</p>
-          <h2>Tamil Nadu roots. All-India reach.</h2>
-          <p>We're based in Tamil Nadu and work with businesses all over India — a shop in Madurai, a startup in Bengaluru, a manufacturer in Gujarat or a clinic in Delhi. Wherever you are, you get a partner you can call, video-meet and message on WhatsApp — not a ticket number.</p>
-          <a href="#contact" class="btn btn-primary">Talk to us</a>
-        </div>
-        <ul class="why-list">
-          <li class="reveal"><span class="why-num">01</span><div><h3>Mobile-first, always</h3><p>Most of your visitors are on phones. Every page is designed for small screens first.</p></div></li>
-          <li class="reveal"><span class="why-num">02</span><div><h3>Fast on real networks</h3><p>Lightweight pages and optimised images that load quickly on 4G, not just office Wi-Fi.</p></div></li>
-          <li class="reveal"><span class="why-num">03</span><div><h3>You own everything</h3><p>Domain, code and content are registered in your name. No lock-in, ever.</p></div></li>
-          <li class="reveal"><span class="why-num">04</span><div><h3>Transparent pricing in ₹</h3><p>Clear quotes with GST invoices. No surprise charges after launch.</p></div></li>
-          <li class="reveal"><span class="why-num">05</span><div><h3>Works wherever you are</h3><p>Remote-first process with calls, video meetings and WhatsApp — plus support long after launch.</p></div></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ TAMIL NADU CITIES ============ -->
-    <section class="section section-alt" id="tamil-nadu">
+    <!-- ============ WAYS TO WORK (PRICING) ============ -->
+    <section class="section ways-sec" id="pricing">
       <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Our home state</p>
-          <h2>Top cities we serve in Tamil Nadu</h2>
-          <p>From Chennai's startups to Coimbatore's manufacturers and Tiruppur's exporters, we build websites for businesses in every corner of Tamil Nadu.</p>
-        </div>
-        <ul class="tn-grid">
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Chennai</strong><span>Capital, IT &amp; startups</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Coimbatore</strong><span>Manufacturing &amp; textiles</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Madurai</strong><span>Temple city &amp; trade</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Tiruchirappalli</strong><span>Education &amp; industry</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Salem</strong><span>Steel &amp; trade hub</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Tiruppur</strong><span>Knitwear exports</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Erode</strong><span>Textiles &amp; turmeric</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Tirunelveli</strong><span>Trade &amp; agriculture</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Vellore</strong><span>Healthcare &amp; education</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Thoothukudi</strong><span>Port city</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Thanjavur</strong><span>Heritage &amp; agriculture</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Hosur</strong><span>Auto &amp; electronics</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Kanchipuram</strong><span>Silk &amp; heritage</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Dindigul</strong><span>Locks &amp; leather</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Karur</strong><span>Home textiles</span></div></li>
-          <li class="tn-city reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Nagercoil</strong><span>Southern gateway</span></div></li>
-        </ul>
-        <p class="tn-note reveal">Don't see your town? We work with businesses across all 38 districts of Tamil Nadu. <a href="#contact">Get in touch</a></p>
-      </div>
-    </section>
-
-    <!-- ============ PROCESS ============ -->
-    <section class="section section-dark" id="process">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">How we work</p>
-          <h2>From first call to launch in four clear steps</h2>
-        </div>
-        <ol class="steps">
-          <li class="step reveal"><span class="step-n">1</span><h3>Discover</h3><p>A free call to understand your business, customers and goals. You get a fixed quote.</p></li>
-          <li class="step reveal"><span class="step-n">2</span><h3>Design</h3><p>We share a clickable design of your key pages. You review, we refine.</p></li>
-          <li class="step reveal"><span class="step-n">3</span><h3>Build</h3><p>We develop, add your content, connect payments, forms and analytics — and test on real phones.</p></li>
-          <li class="step reveal"><span class="step-n">4</span><h3>Launch &amp; grow</h3><p>Go live on your domain, submit to Google, and keep improving with ongoing support.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============ PRICING ============ -->
-    <section class="section" id="pricing">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Pricing</p>
-          <h2>Simple packages. Honest prices.</h2>
+        <div class="hx-head">
+          <h2>Ways to work with us<span class="dotc">.</span></h2>
           <p>Starting prices, one-time. Every project gets a fixed written quote before we start.</p>
         </div>
-
-        <div class="pricing-grid">
-          <article class="price-card reveal">
+        <div class="ways">
+          <article class="way">
+            <span class="way-ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/></svg></span>
             <h3>Starter</h3>
-            <p class="price-desc">For small shops &amp; professionals getting online.</p>
-            <p class="price"><span>from</span> ₹9,999</p>
-            <ul>
-              <li>Up to 5 pages</li>
-              <li>Mobile-responsive design</li>
-              <li>WhatsApp &amp; call buttons</li>
-              <li>Contact form &amp; Google Maps</li>
-              <li>Basic on-page SEO</li>
-              <li>1 year hosting &amp; SSL</li>
-            </ul>
-            <a href="#contact" class="btn btn-ghost btn-block" data-plan="Starter">Choose Starter</a>
+            <p class="way-for">For small shops &amp; professionals getting online.</p>
+            <p class="way-price"><small>from</small> <b class="num">₹9,999</b></p>
+            <ul><li>Up to 5 pages</li><li>Mobile-responsive design</li><li>WhatsApp &amp; call buttons</li><li>Contact form &amp; Google Maps</li><li>Basic on-page SEO</li><li>1 year hosting &amp; SSL</li></ul>
+            <a href="#contact" class="btn btn-ghost btn-sm" data-plan="Starter">Choose Starter</a>
           </article>
-
-          <article class="price-card featured reveal">
-            <span class="badge">Most popular</span>
+          <article class="way featured">
+            <span class="way-badge">Most popular</span>
+            <span class="way-ic"><svg viewBox="0 0 24 24"><path d="M4 19V9l8-5 8 5v10"/><path d="M9 19v-6h6v6"/></svg></span>
             <h3>Business</h3>
-            <p class="price-desc">For growing businesses that want leads.</p>
-            <p class="price"><span>from</span> ₹24,999</p>
-            <ul>
-              <li>Up to 12 pages</li>
-              <li>Custom design &amp; branding</li>
-              <li>Regional language option</li>
-              <li>Blog / news section</li>
-              <li>Google Business Profile setup</li>
-              <li>Analytics &amp; lead tracking</li>
-              <li>3 months free support</li>
-            </ul>
-            <a href="#contact" class="btn btn-primary btn-block" data-plan="Business">Choose Business</a>
+            <p class="way-for">For growing businesses that want leads.</p>
+            <p class="way-price"><small>from</small> <b class="num">₹24,999</b></p>
+            <ul><li>Up to 12 pages</li><li>Custom design &amp; branding</li><li>Regional language option</li><li>Blog / news section</li><li>Google Business Profile setup</li><li>Analytics &amp; lead tracking</li><li>3 months free support</li></ul>
+            <a href="#contact" class="btn btn-primary btn-sm" data-plan="Business">Choose Business</a>
           </article>
-
-          <article class="price-card reveal">
+          <article class="way">
+            <span class="way-ic"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg></span>
             <h3>E-commerce</h3>
-            <p class="price-desc">For selling products online across India.</p>
-            <p class="price"><span>from</span> ₹44,999</p>
-            <ul>
-              <li>Unlimited products</li>
-              <li>UPI, cards &amp; COD payments</li>
-              <li>Order &amp; inventory management</li>
-              <li>Shipping integration</li>
-              <li>Coupons &amp; offers</li>
-              <li>Training for your team</li>
-            </ul>
-            <a href="#contact" class="btn btn-ghost btn-block" data-plan="E-commerce">Choose E-commerce</a>
+            <p class="way-for">For selling online across India.</p>
+            <p class="way-price"><small>from</small> <b class="num">₹44,999</b></p>
+            <ul><li>Unlimited products</li><li>UPI, cards &amp; COD payments</li><li>Order &amp; inventory management</li><li>Shipping integration</li><li>Coupons &amp; offers</li><li>Training for your team</li></ul>
+            <a href="#contact" class="btn btn-ghost btn-sm" data-plan="E-commerce">Choose E-commerce</a>
           </article>
         </div>
-        <p class="pricing-note reveal">Need a custom web app or SaaS product? <a href="#contact">Tell us what you have in mind</a> and we'll scope it with you.</p>
-      </div>
-    </section>
-
-    <!-- ============ ABOUT ============ -->
-    <section class="section section-alt" id="about">
-      <div class="container about-grid">
-        <div class="about-visual reveal" aria-hidden="true">
-          <div class="cube-stack">
-            <svg viewBox="0 0 200 200">
-              <g class="cube c1"><rect x="30" y="30" width="140" height="140" rx="38" fill="var(--brand)"/><path d="M65 128 84.25 75.5 100 112.25 115.75 75.5 135 128" fill="none" stroke="var(--accent)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="84.25" cy="75.5" r="9.5" fill="#fff"/><circle cx="115.75" cy="75.5" r="9.5" fill="#fff"/></g>
-            </svg>
-          </div>
-        </div>
-        <div class="about-copy reveal">
-          <p class="eyebrow">About us</p>
-          <h2>Proudly from Tamil Nadu. Building for all of India.</h2>
-          <p>SaasMinds Solutions is a website design and development company based in Tamil Nadu, working with clients across India. We help small businesses, startups, manufacturers and institutions in every state build a professional presence online — and turn it into a dependable source of customers.</p>
-          <p>Like the minds in our name, we bring sharp thinking to every side of your website: design, technology, content and growth, all built to fit.</p>
-          <div class="values">
-            <div><strong>Clarity</strong><span>Plain-language advice, no jargon.</span></div>
-            <div><strong>Craft</strong><span>Clean code and careful design.</span></div>
-            <div><strong>Commitment</strong><span>We're here long after launch.</span></div>
-          </div>
-        </div>
+        <p class="ways-note">Need a custom web app, mobile app or SaaS product? <a href="#contact">Tell us what you have in mind</a> and we'll scope it with you.</p>
       </div>
     </section>
 
     <!-- ============ FAQ ============ -->
-    <section class="section" id="faq">
-      <div class="container narrow">
-        <div class="section-head reveal">
-          <p class="eyebrow">FAQ</p>
-          <h2>Questions we hear often</h2>
+    <section class="section faq-sec" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <h2>Questions we get asked<span class="dotc">.</span></h2>
+          <p>Still have a question? Ask us directly.</p>
+          <div class="faq-btns">
+            <a class="btn btn-dark btn-sm" href="https://wa.me/910000000000" data-config="whatsapp" target="_blank" rel="noopener">Ask on WhatsApp</a>
+            <a class="btn btn-ghost btn-sm" href="mailto:hello@saasminds.example">Email us</a>
+          </div>
         </div>
         <div class="faq-list">
-          <details class="reveal">
+          <details class="">
             <summary>How long does it take to build a website?</summary>
             <p>A Starter website is usually ready in about 7–10 working days once we have your content. Business sites take 2–4 weeks, and e-commerce stores 4–6 weeks depending on the number of products and integrations.</p>
           </details>
-          <details class="reveal">
+          <details class="">
             <summary>Can my website be in Tamil, Hindi or another Indian language?</summary>
             <p>Yes. We build sites in English, Tamil, Hindi and other Indian languages — fully in one language, or multilingual with a simple language switch — with proper fonts that read well on phones.</p>
           </details>
-          <details class="reveal">
+          <details class="">
             <summary>Do you provide domain, hosting and email?</summary>
             <p>Yes. We can register your .in or .com domain in your name, host the website with SSL, and set up professional business email like you@yourbusiness.in.</p>
           </details>
-          <details class="reveal">
+          <details class="">
             <summary>Will I be able to update the website myself?</summary>
             <p>If you'd like to, we build on an easy editor and train you. Or simply send us changes on WhatsApp and we'll handle them.</p>
           </details>
-          <details class="reveal">
+          <details class="">
             <summary>I'm not in Tamil Nadu. Can we still work together?</summary>
             <p>Absolutely. We work with businesses in every part of India — and abroad — entirely online over phone, video calls and WhatsApp. Our process, invoices (with GST) and support work the same wherever you are.</p>
           </details>
-          <details class="reveal">
+          <details class="">
             <summary>What are the payment terms?</summary>
             <p>Typically 50% to start and 50% before launch, with a proper GST invoice. Payment by UPI, bank transfer or cheque.</p>
           </details>
-        </div>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section class="section section-dark" id="contact">
+    <section class="section contact-sec" id="contact">
       <div class="container contact-grid">
-        <div class="contact-copy reveal">
-          <p class="eyebrow">Contact</p>
-          <h2>Let's build your website.</h2>
-          <p>Wherever you are in India, tell us a little about your business and we'll get back within one working day with ideas and a free quote.</p>
-          <ul class="contact-list">
-            <li><span>📞</span><a href="tel:+910000000000" data-config="phone">+91 00000 00000</a></li>
-            <li><span>✉️</span><a href="mailto:hello@saasminds.example" data-config="email">hello@saasminds.example</a></li>
-            <li><span>💬</span><a href="https://wa.me/910000000000" data-config="whatsapp" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
-            <li><span>📍</span><span data-config="address">Tamil Nadu, India</span></li>
+        <div class="contact-copy">
+          <h2>Tell us what you need<span class="dotc">.</span></h2>
+          <p>A few lines is enough to start. We reply within 2–3 working days with ideas and a free quote.</p>
+          <ol class="c-steps">
+            <li><span>1</span><div><b>We read your brief</b>A person reads it, not a bot.</div></li>
+            <li><span>2</span><div><b>A short call</b>A few questions about your business, scope and timing.</div></li>
+            <li><span>3</span><div><b>A fixed quote</b>A clear price in ₹ before any work starts.</div></li>
+          </ol>
+          <ul class="c-links">
+            <li><a href="tel:+910000000000" data-config="phone">+91 00000 00000</a></li>
+            <li><a href="mailto:hello@saasminds.example" data-config="email">hello@saasminds.example</a></li>
           </ul>
         </div>
 
-        <form class="contact-form reveal" id="contact-form" novalidate>
+        <form class="contact-form c-form" id="contact-form" novalidate>
+          <fieldset class="c-chips">
+            <legend>What do you need? <span>Pick one or more</span></legend>
+            <label class="chip-opt"><input type="checkbox" value="Business website"><span>Business website</span></label><label class="chip-opt"><input type="checkbox" value="E-commerce store"><span>E-commerce store</span></label><label class="chip-opt"><input type="checkbox" value="Web app / SaaS"><span>Web app / SaaS</span></label><label class="chip-opt"><input type="checkbox" value="Mobile app"><span>Mobile app</span></label><label class="chip-opt"><input type="checkbox" value="SEO & Google"><span>SEO &amp; Google</span></label><label class="chip-opt"><input type="checkbox" value="Indian language site"><span>Indian language site</span></label><label class="chip-opt"><input type="checkbox" value="Redesign of existing site"><span>Redesign of existing site</span></label><label class="chip-opt"><input type="checkbox" value="Hosting & care"><span>Hosting &amp; care</span></label><label class="chip-opt"><input type="checkbox" value="Not sure yet"><span>Not sure yet</span></label>
+          </fieldset>
+          <input type="hidden" name="service" value="Not sure yet">
           <div class="field-row">
-            <label>Your name<input type="text" name="name" autocomplete="name" required></label>
-            <label>Phone / WhatsApp<input type="tel" name="phone" autocomplete="tel" inputmode="tel" required></label>
+            <label>Your name<input type="text" name="name" autocomplete="name" placeholder="Priya Raman" required></label>
+            <label>Phone / WhatsApp<input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210" required></label>
           </div>
           <div class="field-row">
-            <label>Business name<input type="text" name="business" autocomplete="organization"></label>
-            <label>City / State<input type="text" name="city" autocomplete="address-level2" placeholder="e.g. Chennai, Pune, Delhi"></label>
+            <label>Email<input type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@business.com" required></label>
+            <label><span>Business name <span class="opt">optional</span></span><input type="text" name="business" autocomplete="organization" placeholder="Golden Crust Bakery"></label>
           </div>
-          <label>What do you need?
-            <select name="service">
-              <option>Business website</option><option>E-commerce store</option><option>Web app / SaaS</option><option>Redesign of existing site</option><option>SEO &amp; Google Business</option><option>Not sure yet</option>
-            </select>
-          </label>
-          <label>Tell us about your project<textarea name="message" rows="4" placeholder="A few lines about your business and what you'd like the website to do."></textarea></label>
+          <label><span>City / State <span class="opt">optional</span></span><input type="text" name="city" autocomplete="address-level2" placeholder="e.g. Chennai, Pune, Kochi"></label>
+          <!-- Spam trap: hidden from people, bots tend to fill it in -->
+          <label class="hp" aria-hidden="true">Leave this empty<input type="text" name="company_site" tabindex="-1" autocomplete="off"></label>
+          <label>About the project<textarea name="message" rows="3" placeholder="What do you sell, who are your customers, and when do you need it live?"></textarea></label>
           <div class="form-actions">
-            <button type="submit" class="btn btn-primary" data-send="whatsapp">Send on WhatsApp</button>
-            <button type="submit" class="btn btn-ghost light" data-send="email">Send by email</button>
+            <button type="submit" class="btn btn-primary" data-send="email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5 2.5 7z"/><path d="m10 13 11-10"/></svg>Send project brief</button>
+            <button type="submit" class="btn btn-ghost" data-send="whatsapp">Send on WhatsApp</button>
           </div>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
@@ -465,30 +769,31 @@
   </main>
 
   <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <a href="#top" class="brand light">
-          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
-            <rect width="64" height="64" rx="18" fill="var(--brand)"/><path d="M16 44.8 24.8 20.8 32 37.6 39.2 20.8 48 44.8" fill="none" stroke="var(--accent)" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.8" cy="20.8" r="4.4" fill="#fff"/><circle cx="39.2" cy="20.8" r="4.4" fill="#fff"/>
-          </svg>
-          <span class="brand-text">Saas<strong>Minds</strong><small>Solutions</small></span>
+  <footer class="site-footer fx">
+    <div class="container fx-grid">
+      <div class="fx-brand">
+        <a href="#top" class="brand" aria-label="SaasMinds Solutions home">
+          <svg class="brand-mark sq-mark" viewBox="0 2 100 100" width="40" height="40" aria-hidden="true" focusable="false"><g class="sq-spin" stroke-width="8" stroke-linejoin="round"><polygon class="sq-p sq-tl" points="31.5 14.5 43.6 37 43.6 66 31.5 43.5" fill="url(#sqg-tl)" stroke="url(#sqg-tl)"/><polygon class="sq-p sq-tr" points="68.5 14.5 56.4 37 56.4 66 68.5 43.5" fill="url(#sqg-tr)" stroke="url(#sqg-tr)"/><polygon class="sq-p sq-l" points="8.4 20.5 22 12.3 22 91.7 8.4 91.7" fill="url(#sqg-l)" stroke="url(#sqg-l)"/><polygon class="sq-p sq-r" points="78 12.3 91.6 20.5 91.6 91.7 78 91.7" fill="url(#sqg-r)" stroke="url(#sqg-r)"/></g></svg>
+          <span class="brand-text">Saas<strong>Minds</strong><small>Think · Build · Grow</small></span>
         </a>
-        <p>Website design &amp; development company based in Tamil Nadu, serving businesses across India.</p>
+        <a class="fx-mail" href="mailto:hello@saasminds.example">hello@saasminds.example</a>
+        <p class="fx-meta"><a href="tel:+910000000000">+91 00000 00000</a><br>Tamil Nadu, India</p>
+        <ul class="fx-social">
+          <li><a href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm5.8 15.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5z"/></svg></a></li>
+          <li><a href="mailto:hello@saasminds.example" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg></a></li>
+        </ul>
       </div>
       <div>
-        <h4>Services</h4>
-        <ul><li><a href="#services">Business websites</a></li><li><a href="#services">E-commerce</a></li><li><a href="#services">Web apps</a></li><li><a href="#services">SEO</a></li></ul>
+        <h4>What we do</h4>
+        <ul><li><a href="#services">Business websites</a></li><li><a href="#services">E-commerce stores</a></li><li><a href="#services">Web apps &amp; SaaS</a></li><li><a href="#services">Mobile apps</a></li><li><a href="#services">SEO &amp; Google</a></li><li><a href="#services">Indian language sites</a></li><li><a href="#services">Hosting &amp; care</a></li></ul>
+      </div>
+      <div>
+        <h4>Templates</h4>
+        <ul><li><a href="templates/restaurant/index.html">Restaurant</a></li><li><a href="templates/cafe/index.html">Café</a></li><li><a href="templates/bakery/index.html">Bakery</a></li><li><a href="templates/hospital/index.html">Hospital</a></li><li><a href="templates/jewellery/index.html">Jewellery</a></li><li><a href="templates/real-estate/index.html">Real estate</a></li><li><a href="templates/index.html">All templates</a></li></ul>
       </div>
       <div>
         <h4>Company</h4>
-        <ul><li><a href="#about">About</a></li><li><a href="#work">Our work</a></li><li><a href="templates/">Templates</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul>
-      </div>
-      <div>
-        <h4>Tamil Nadu</h4>
-        <p class="footer-cities">Chennai&nbsp;· Coimbatore&nbsp;· Madurai&nbsp;· Tiruchirappalli&nbsp;· Salem&nbsp;· Tiruppur&nbsp;· Erode&nbsp;· Tirunelveli&nbsp;· Vellore&nbsp;· Thoothukudi&nbsp;· Thanjavur&nbsp;· Hosur</p>
-        <h4 class="footer-sub">Across India</h4>
-        <p class="footer-cities">Bengaluru&nbsp;· Mumbai&nbsp;· Delhi NCR&nbsp;· Hyderabad&nbsp;· Kolkata&nbsp;· Pune&nbsp;· Kochi&nbsp;· and beyond</p>
+        <ul><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -501,6 +806,14 @@
     <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5l-.1-.1z"/></svg>
   </a>
 
-  <script src="js/main.js" defer></script>
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle class="tt-track" cx="24" cy="24" r="21"/><circle class="tt-ring" cx="24" cy="24" r="21" pathLength="100"/><path class="tt-arrow" d="M24 31V17M18 22.5l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/theme.js?v=20261122g"></script>
+  <script src="js/loader.js?v=20261122g" defer></script>
+  <script src="js/main.js?v=20261122g" defer></script>
+  <script src="js/motion.js?v=20261122g" defer></script>
+  <script src="js/home.js?v=20261122g" defer></script>
 </body>
 </html>

@@ -1,23 +1,162 @@
-# SaasMinds Solutions — Website
+# 🚀 SaasMinds Solutions
 
-Marketing website for **SaasMinds Solutions**, a website design & development company based in Tamil Nadu, serving businesses across India.
+### Think. Build. Grow.
 
-It's a static site: plain HTML, CSS and JavaScript with no build step and no dependencies apart from Google Fonts.
+**We transform business ideas into powerful digital experiences.**
 
-## Structure
+SaasMinds Solutions is a technology-driven website design and development company based in Tamil Nadu, India. We help businesses establish their digital presence through modern websites, custom web applications, e-commerce platforms, ERP solutions and business automation.
+
+<p align="center">
+  <img src="assets/logo-mark.png" alt="SaasMinds Solutions" width="420"/>
+</p>
+
+<p align="center">
+  <a href="https://jayeskumar.github.io/takeuonline">🌐 Website</a> •
+  <a href="https://jayeskumar.github.io/takeuonline/templates/">🎨 Explore Demos</a> •
+  <a href="https://wa.me/910000000000">💬 Contact Us</a>
+</p>
+
+---
+
+## 💡 What We Do
+
+We build digital solutions that make businesses smarter, faster and more scalable.
+
+| Service | Description |
+|---|---|
+| 🌐 Website Development | Modern, responsive and professional business websites |
+| 💻 Web Applications | Custom web-based applications and dashboards |
+| 📱 Mobile Apps | Android and iPhone apps for bookings, orders and loyalty |
+| 🛒 E-commerce Solutions | Online stores and digital commerce platforms |
+| 🧾 ERP & Billing Software | Business management and billing solutions |
+| 🎨 UI/UX Design | Modern, intuitive and user-friendly experiences |
+| ⚙️ Business Automation | Smart digital workflows and process automation |
+| 🛠️ Custom Software | Tailored technology solutions for businesses |
+
+---
+
+## 🎨 Explore Our Website Templates
+
+Discover our collection of industry-specific website demos, designed to help businesses visualize their digital presence.
+
+| Industry | Live Demo |
+|---|---|
+| 💊 Pharmacy | [Explore Demo](templates/pharmacy/) |
+| 🍽️ Restaurant | [Explore Demo](templates/restaurant/) |
+| 🏥 Hospital | [Explore Demo](templates/hospital/) |
+| 🧪 Labs & Scans | [Explore Demo](templates/labs-scans/) |
+| 🎂 Bakery | [Explore Demo](templates/bakery/) |
+| 💇 Salon & Spa | [Explore Demo](templates/salon/) |
+| 🎓 School & College | [Explore Demo](templates/school/) |
+| 💪 Gym & Fitness | [Explore Demo](templates/gym/) |
+| 🏡 Real Estate | [Explore Demo](templates/real-estate/) |
+| 📱 Mobile Shop | [Explore Demo](templates/mobile-shop/) |
+| 📸 Photography & Films | [Explore Demo](templates/photography/) |
+| 👗 Fashion & Clothing | [Explore Demo](templates/fashion/) |
+| ☕ Café | [Explore Demo](templates/cafe/) |
+| 💍 Jewellery | [Explore Demo](templates/jewellery/) |
+
+**Have a business? Let's build a website for it.**
+
+---
+
+## ✨ Why SaasMinds?
+
+- 🎯 Business-focused digital solutions.
+- 🎨 Modern and creative UI/UX.
+- 📱 Mobile-first responsive development.
+- ⚡ Performance-focused websites.
+- 🔧 Customizable and scalable solutions.
+- 🤝 Dedicated development and support.
+
+---
+
+## 🛠️ Technology Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,vue,react,python,fastapi,nodejs,mongodb,postgres,git,figma&perline=7" alt="Technology stack"/>
+</p>
+
+---
+
+## 🔄 Our Development Process
+
+```mermaid
+flowchart LR
+    A["💡 Discover"] --> B["📋 Plan"]
+    B --> C["🎨 Design"]
+    C --> D["💻 Develop"]
+    D --> E["🚀 Launch"]
+    E --> F["🛠️ Support"]
+
+    style A fill:#087cf5,color:#fff
+    style B fill:#087cf5,color:#fff
+    style C fill:#713bde,color:#fff
+    style D fill:#713bde,color:#fff
+    style E fill:#087cf5,color:#fff
+    style F fill:#087cf5,color:#fff
+```
+
+---
+
+## 🌍 Our Mission
+
+To empower businesses with accessible, innovative and reliable digital solutions that simplify operations, improve customer experiences and accelerate growth.
+
+## 🔮 Our Vision
+
+To become a trusted technology partner for businesses by combining creativity, engineering and innovation.
+
+---
+
+## 📬 Let's Build Something Great Together!
+
+Have an idea, a business or a project in mind?
+
+Let's turn it into a digital experience.
+
+<p align="center">
+  <a href="https://jayeskumar.github.io/takeuonline">🌐 Visit Our Website</a>
+  &nbsp; | &nbsp;
+  <a href="https://wa.me/910000000000">💬 WhatsApp</a>
+  &nbsp; | &nbsp;
+  <a href="mailto:hello@saasminds.example">✉️ Email Us</a>
+</p>
+
+<p align="center">
+  <b>SaasMinds Solutions</b><br/>
+  Think · Build · Grow 🚀
+</p>
+
+---
+
+## 🛠️ Developer notes
+
+### Structure
 
 ```
-index.html        Single-page site: hero, services, work, why us, process, pricing, about, FAQ, contact
+index.html        Single-page site: hero, services, templates, problems we solve, pricing, FAQ, contact
 404.html          Not-found page
-css/style.css     All styles (light + automatic dark mode, responsive down to small phones)
-js/main.js        Contact details, mobile menu, scroll effects, work filters, contact form
-assets/favicon.svg
+css/style.css     All styles (light + dark theme, responsive down to small phones).
+                  Brand colours from the logo live in :root: --cyan, --brand (blue), --accent (purple), --grad
+css/home.css      Homepage design (v2): floating pill header, rotating hero, stacked service cards, dark bands
+js/home.js        Homepage extras: rotating hero word, "What do you need?" chips feeding the contact form
+js/theme.js       Light / dark theme switch (shared by the homepage and templates gallery)
+js/main.js        Contact details, mobile menu, scroll effects, template slider, contact form
+js/loader.js, js/cube.js, js/motion.js, css/motion.css
+                  Intro loader, 3D cube and scroll / hover motion effects
+assets/
+  logo-mark.svg     The M mark (used in the header, footer and About section)
+  logo-mark.png Original full logo (cube, wordmark and "Think · Build · Grow")
+  logo-email.png    PNG logo used in the EmailJS emails
+  favicon.svg
+emailjs/          HTML for the EmailJS enquiry and auto-reply templates
 templates/        Industry demo websites to show clients (see below)
 ```
 
-## Website templates (client demos)
+### Website templates (client demos)
 
-`templates/index.html` is a gallery page with live previews of nine demo websites, each for a fictional business with its own look:
+`templates/index.html` is a gallery page with live previews of fourteen demo websites, each for a fictional business with its own look:
 
 | Folder | Industry | Highlights |
 |---|---|---|
@@ -30,49 +169,29 @@ templates/        Industry demo websites to show clients (see below)
 | `school/` | School / college | Admissions, academics, facilities, notice board |
 | `gym/` | Gym & fitness | Plans, class schedule, BMI calculator, free trial |
 | `real-estate/` | Builders & realty | Property filters, amenities, EMI calculator, site visits |
+| `mobile-shop/` | Mobile phone shop | Phones with EMI, accessories, repair prices, exchange value estimator |
+| `photography/` | Photography & videography | Portfolio gallery with filters, wedding packages, date booking |
+| `fashion/` | Fashion & clothing boutique | Shop by category, new arrivals (women / men / kids), offers, tailoring |
+| `cafe/` | Café & coffee shop | Tabbed menu with ₹ prices and veg marks, work-friendly perks, events, table booking |
+| `jewellery/` | Jewellery store | Today's gold rate, collections, savings scheme calculator, appointments |
 
-### Premium 3D templates
+The **mobile shop** template uses real photos in `templates/mobile-shop/img/`, downloaded from [Unsplash](https://unsplash.com/license) (free for commercial use, no attribution required; credited in the template footer anyway), except the Galaxy S-series, Nord CE and Galaxy A-series product images, which are manufacturer product renders added by the team (`assets/*5G*`, optimised copies in `img/`): store display by Jason Leung, iPhone 15 Pro by Thai Nguyen, earbuds by atelierbyvineeth, USB-C cable by Marcus Urbenz, smartwatch by Artur Łuczka, phone cases by Behar Zenuni and phone repair by PR MEDIA. The **bakery** template also uses Unsplash photos, in `templates/bakery/img/`: bakery display by Kirsten Drew, bakery counter by Elisha Terada, chocolate cake by David Holifield, strawberry gateau by Léo Roza, croissants by Hannah Fleming-Hlll and Raymond Petrik, cookies by Oleg Bersenev and Girl with red hat, red velvet cupcakes by Owen Bruce and Zayed Ahmed Zadu, breads by Bon Vivant and Wesual Click, and the birthday cake by David Trinks. All other templates now use free Unsplash photos too, stored in each template's own `img/` folder (restaurant, café, pharmacy, hospital, labs & scans, salon, school, gym, real estate, fashion, jewellery, photography). Each template footer credits Unsplash; the Unsplash License allows commercial use without attribution. People in the photos are not the fictional staff named in the demos: doctor cards keep initials, and stylist and coach cards show the work (hands, equipment) rather than faces, so swap in the client's real team photos when you customise a template.
 
-Three cinematic, scroll-animated templates with real photography and 3D effects:
-
-| Folder | Industry | 3D / motion highlights |
-|---|---|---|
-| `silk-saree/` | Silk saree boutique | WebGL silk that ripples under the mouse (Three.js shader), 3D colour carousel while you scroll, sticky craft story, tilt cards, bridal unveil |
-| `barber/` | Barbershop | Spinning 3D barber pole (Three.js), crossing tickers, live open/closed clock (IST), tap-to-build price ticket with stamp, 3D barber carousel |
-| `villas/` | Luxury villas / residences | Hero photo shrinks into an arch, villa floors lift apart in CSS 3D, sideways-scrolling gallery, self-drawing location route |
-
-They load GSAP + ScrollTrigger, Lenis (smooth scroll) and Three.js from public CDNs, plus `templates/premium.js` / `premium.css` for shared motion helpers. If a library fails to load, or the visitor has "reduce motion" turned on, all content still shows, just without the motion. Photos are from Unsplash; see `templates/CREDITS.md`.
-
-### Cinematic scroll-story templates
-
-Inspired by the "scroll-driven, cinematic" style of template libraries such as ScrollTide, but every design, illustration, name and line of copy here is original. Each page is a pinned scene that plays like a short film as you scroll:
-
-| Folder | Industry | Story told by the scroll |
-|---|---|---|
-| `solar/` | Rooftop solar | A full day passes: the sky shifts from dawn to night, the sun arcs overhead, panels track it, kWh and ₹ saved count up, the battery fills and house lights switch on |
-| `tech/` | IT / software company | A WebGL field of thousands of particles morphs from globe to grid to knot to wave, one shape per service chapter |
-| `travel/` | Travel & tours | Six parallax layers of misty hills part, a mountain train climbs a curved track, altitude counts to 2,240 m, and an elevation route draws itself |
-| `jewellery/` | Jewellery showroom | A braided 3D gold bangle with gems (Three.js, metallic reflections) moves between poses beside a 916 hallmark counter |
-| `coffee/` | Coffee house / roastery | Zoom-through scenes from estate to cherries to roast to brass filter, with the distance to your cup counting down |
-| `wedding/` | Wedding photography | Photos "develop" from blurry sepia film to full colour, then roll by on a 35 mm film strip |
-
-When shown as a gallery preview, each scene plays on a loop on its own.
-
-### Techniques & open-source references
-
-The motion layer is plain JavaScript in `templates/premium.js` (split-text reveals, parallax, clip-path unveils, scrubbed word highlights, count-ups, self-drawing SVG lines, horizontal reels) on top of these open-source libraries loaded from CDNs:
-
-- [GSAP + ScrollTrigger](https://github.com/greensock/GSAP): pinned sections, scrubbed timelines, horizontal reels
-- [Lenis](https://github.com/darkroomengineering/lenis) (MIT): smooth scrolling
-- [Three.js](https://github.com/mrdoob/three.js) (MIT): WebGL silk, barber pole, particle field and gold bangle
-
-Patterns were studied from open-source projects including [Scrollama](https://github.com/russellsamora/scrollama) (scrollytelling steps), [Locomotive Scroll](https://github.com/locomotivemtl/locomotive-scroll) and [Rellax](https://github.com/dixonandmoe/rellax) (parallax), [vanilla-tilt.js](https://github.com/micku7zu/vanilla-tilt.js) (3D tilt), [SplitType](https://github.com/lukePeavey/SplitType) (text splitting), the [Fireship Three.js scroll demo](https://github.com/fireship-io/threejs-scroll-animation-demo) and [Codrops scroll experiments](https://github.com/codrops/TileScroll). No code was copied from them. The ideas were reimplemented in small vanilla functions.
+Icons in the templates are line drawings from one shared sprite, `templates/icons.svg` (use `<svg class="ti"><use href="../icons.svg#pin"/></svg>`; they take the surrounding text colour). No emojis are used as icons.
 
 All templates share `templates/shared.css` and `templates/shared.js` (header, mobile menu, forms, tabs, footer). Each sets its own colours and fonts in a `<style>` block at the top. Every template has a dark bar at the top linking back to the gallery, plus a **Get this website** button. That button opens the main site's contact form with the template already filled in (`index.html?template=Name#contact`). The bar is hidden automatically when a template is shown as a preview in the gallery.
 
-Forms in the templates are demo-only: they show a thank-you message and don't send anything. To turn a template into a client's real site, copy its folder, replace the names, contact details and content, swap the emoji/gradient visuals for real photos, and remove the demo bar.
+Forms in the templates are demo-only: they show a thank-you message and don't send anything. To turn a template into a client's real site, copy its folder, replace the names, contact details and content, swap the drawn / gradient visuals for real photos, and remove the demo bar.
 
-## Run locally
+### Light / dark theme
+
+The sliding sun / moon switch in the header changes the site between light and dark. The choice is saved in the visitor's browser and applies to the homepage, the templates gallery and the 404 page. Light is the default for everyone; dark is used only after a visitor picks it. Dark colours are defined in `css/style.css` under `:root[data-theme="dark"]`. The demo templates keep their own designs.
+
+### Updating CSS or JS
+
+Pages load `css/style.css`, `js/*.js` and the templates' `shared.css` / `shared.js` with a `?v=` version tag so visitors' browsers don't keep an old copy. After changing one of those files, bump the date in the tag (search for `?v=`).
+
+### Run locally
 
 Open `index.html` in a browser, or serve the folder:
 
@@ -81,18 +200,43 @@ python3 -m http.server 8080
 # then visit http://localhost:8080
 ```
 
-## Before going live: things to update
+### Before going live: things to update
 
-1. **Contact details.** Edit the `CONTACT` object at the top of `js/main.js` (phone, WhatsApp number, email, address). Every phone, email and WhatsApp link on the page is filled from there. Also replace the placeholder values in `index.html` (search for `0000000000` and `saasminds.example`) so the links work even with JavaScript off.
+1. **Contact details.** These live in the `CONTACT` object at the top of `js/main.js` (currently +91 00000 00000, WhatsApp 910000000000, hello@saasminds.example). Every phone, email and WhatsApp link on the page is filled from there; the same values are also written into `index.html` so the links work with JavaScript off, and into `emailjs/auto-reply-template.html`. Change all three places if they ever change.
 2. **Pricing.** The packages in the `#pricing` section are starting points; adjust them to your real rates.
-3. **Our Work.** The six cards in `#work` show the *kinds* of projects you build. Swap in real client projects with screenshots when you have them (replace the gradient `.work-thumb` with an `<img>`).
-4. **SEO.** Update the `<title>`, `<meta name="description">` and the JSON-LD block in `index.html` with your exact city/address, and add a `<link rel="canonical">` once you have a domain.
+3. **SEO.** Update the `<title>`, `<meta name="description">` and the JSON-LD block in `index.html` with your exact city/address, and add a `<link rel="canonical">` once you have a domain.
 
-## How the contact form works
+### How the contact form works
 
-There's no server. When a visitor submits the form it builds a message from their answers and opens either **WhatsApp** (`wa.me`) or their **email app** (`mailto:`), addressed to you. To collect submissions in an inbox or a database instead, point the form at a service such as Formspree, Netlify Forms or your own backend.
+The form has two buttons:
 
-## Deploy
+- **Send on WhatsApp** opens WhatsApp with the visitor's answers, addressed to your number.
+- **Send by email** sends the enquiry straight to your inbox through [EmailJS](https://www.emailjs.com/). Email is required, and every visitor gets a thank-you copy at that address.
+
+EmailJS settings are in the `EMAILJS` object at the top of `js/main.js`:
+
+| Setting | Where to find it in EmailJS |
+|---|---|
+| `serviceId` | Email Services → your service |
+| `templateId` | Email Templates → enquiry template → Settings |
+| `autoReplyTemplateId` | Email Templates → auto-reply template → Settings (optional) |
+| `publicKey` | Account → General → Public Key |
+
+If `templateId` or `publicKey` is ever emptied, **Send by email** falls back to opening the visitor's email app. The HTML for both email templates is in `emailjs/`. Variables sent to EmailJS: `name`, `phone`, `email`, `reply_to`, `business`, `city`, `service`, `message` (empty optional fields are sent as "—"). Don't also turn on EmailJS's own Auto-Reply tab, or visitors get two thank-you emails. A hidden spam-trap field quietly drops submissions from bots.
+
+### Social links
+
+
+### SEO
+
+- `robots.txt`, `sitemap.xml` and `llms.txt` live in the site root. Add any new public page to `sitemap.xml` and update its `<lastmod>`.
+- Structured data (JSON-LD) is in the `<head>` of `index.html` (Organization, WebSite, ProfessionalService with services and prices) and `templates/index.html` (CollectionPage). Update prices there if the pricing section changes.
+- The share image for WhatsApp / LinkedIn / X is `assets/og-image.jpg` (1200×630).
+- Demo templates are `noindex` on purpose (fictional businesses).
+- The intro loader plays once per browser session to keep repeat page loads fast.
+- Latest audit and action plan: `seo-audit/`.
+
+### Deploy
 
 Any static host works: GitHub Pages, Netlify, Vercel, Cloudflare Pages, Render static sites, or ordinary shared hosting (upload the files to `public_html`).
 
