@@ -2,28 +2,28 @@
 
 Marketing website for **Takeuonline** ("Take U Online"), a website design & development company serving businesses across India.
 
-A static site: plain HTML, CSS and JavaScript. No build step and no dependencies apart from Google Fonts (Bricolage Grotesque + DM Sans).
+A static site: plain HTML, CSS and JavaScript. No build step and no dependencies apart from Google Fonts (Bricolage Grotesque + DM Sans). Live at https://jayeskumar.github.io/takeuonline/ once GitHub Pages is switched on.
 
 ## Structure
 
 ```
-index.html        Landing page: hero, services (tabs), designs reel, offline vs online,
-                  process timeline, quote builder, promises, FAQ, contact
+index.html        Single-page site: hero, cities strip, services, designs, why us,
+                  Tamil Nadu cities, process, pricing, free website check, about, FAQ, contact
 404.html          Not-found page (self-contained)
-css/style.css     All styles (responsive down to small phones)
-js/main.js        Contact details, prices, tabs, hero board, quote builder, contact form
+css/style.css     All styles: teal + orange theme, automatic dark mode, responsive to small phones
+js/main.js        Contact details, mobile menu, scroll effects, design filters, contact form
 assets/           favicon.svg, app icons (PNG) and og-image.png (link preview on WhatsApp/Facebook)
-manifest.webmanifest, robots.txt
+manifest.webmanifest, robots.txt, .nojekyll
 templates/        18 industry demo websites + gallery page (templates/index.html)
 ```
 
-Lead features on the landing page: quote builder that pre-fills the contact form, free website check (sends the visitor's link to you on WhatsApp), filterable design carousel, and a Call / WhatsApp / Quote bar on phones.
+Extras: a free website check (sends the visitor's link to you on WhatsApp), "Use this design" links that fill in the contact form, and a Call / WhatsApp / Free quote bar on phones.
 
 ## Before going live: things to update
 
 1. **Contact details.** Edit the `CONTACT` object at the top of `js/main.js` (phone, WhatsApp number, email, address). Every phone, email and WhatsApp link is filled from there. Also replace the placeholders in `index.html` (search for `0000000000` and `takeuonline.example`) so links work even with JavaScript off.
-2. **Prices.** The quote builder reads `PLANS` and `ADDONS` in `js/main.js`. The plan cards in the `#quote` section of `index.html` show the same base prices; keep them in step.
-3. **SEO.** Update the `<title>`, `<meta name="description">` and the JSON-LD block in `index.html` with your city/address. Once you have a domain, add a `<link rel="canonical">` and change `og:image` to a full URL (`https://yourdomain/assets/og-image.png`) so link previews show on WhatsApp. The FAQ structured data in the `<head>` mirrors the FAQ section; update both together.
+2. **Pricing.** The three packages in the `#pricing` section are starting points; adjust them to your real rates.
+3. **SEO.** Update the `<title>`, `<meta name="description">` and the JSON-LD block in `index.html` with your city/address. When you move to your own domain, change the three GitHub Pages URLs in the `<head>` (canonical, og:url, og:image). The FAQ structured data in the `<head>` mirrors the FAQ section; update both together.
 
 ## Templates
 
