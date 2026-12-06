@@ -449,3 +449,10 @@ main { overflow-x: clip; }
   .js .reveal[data-reveal] { transform: none; }
   .js .step:not(.lit) .step-n { filter: none; transform: none; }
 }
+
+/* Phones: smaller WhatsApp button and no back-to-top button, so neither covers the text. */
+@media (max-width: 720px) {
+  .to-top { display: none; }
+  .wa-float { right: 14px; bottom: 14px; width: 50px; height: 50px; }
+  .wa-float svg { width: 26px; height: 26px; }
+}

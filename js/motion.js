@@ -51,6 +51,18 @@
     el.classList.add("split");
   }
   if (!reduce) $$(".hero h1:not(.no-split), .section-head h2, .why-copy h2, .about-copy h2, .contact-copy h2").forEach(splitWords);
+  // Split headings outside a .reveal block (e.g. the contact heading) reveal themselves when seen.
+  if (!reduce) {
+    var lone = $$(".split").filter(function (el) { return !el.closest(".reveal"); });
+    if (hasIO) {
+      var splitIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); splitIO.unobserve(e.target); } });
+      }, { threshold: .2 });
+      lone.forEach(function (el) { splitIO.observe(el); });
+    } else {
+      lone.forEach(function (el) { el.classList.add("in"); });
+    }
+  }
 
   /* ---------- 2. Scroll-driven effects (one rAF per scroll) ---------- */
   var header = $(".site-header");

@@ -394,3 +394,9 @@ body.v2 {
   .v2 .svc-big { font-size: 1.7rem; margin: 0 0 10px; }
   .v2 .svc-chips i { font-size: .74rem; padding: 5px 10px; }
 }
+
+/* Phones: a plain list of service cards. Sticky stacking hid most of each card on small screens. */
+@media (max-width: 720px) {
+  .v2 .svc-stack { gap: 16px; }
+  .v2 .svc { position: relative; top: auto; box-shadow: none; }
+}
